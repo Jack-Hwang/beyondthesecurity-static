@@ -113,6 +113,10 @@ MAX_LINES_PER_CHUNK = int(os.getenv("MAX_LINES_PER_CHUNK", "300"))
 # Optional MISRA addon rule-texts file for cppcheck (user-provided; not redistributed with this project).
 MISRA_RULE_TEXTS = os.getenv("MISRA_RULE_TEXTS", "")
 
+# Optional explicit path to the cppcheck MISRA addon (misra.py); auto-located
+# next to the resolved cppcheck binary when unset.
+MISRA_ADDON_PATH = os.getenv("MISRA_ADDON_PATH", "")
+
 # MISRA C++:2023 rule catalog (179 rules with detection strategy, tool mappings,
 # rationale, compliant/non-compliant examples). Drives precise rule-ID mapping,
 # finding enrichment, and the built-in lexical/preprocessor pattern detector.

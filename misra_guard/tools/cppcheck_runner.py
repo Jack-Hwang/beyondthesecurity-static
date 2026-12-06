@@ -27,6 +27,34 @@ class CppcheckRunner:
         # ledger would misread as "checked_external_no_violation" (CLAUDE.md 2.1).
         return tool_is_runnable(self.executable)
 
+    # Bare ``--addon=misra`` relies on cppcheck resolving the addon name on
+    # its own, which fails on several packaged builds (measured: the winget
+    # POSIX layout reports "Did not find addon misra.py" even though the
+    # addon sits under ../share/cppcheck/addons).  Locating the file here and
+    # passing the FULL PATH keeps the MISRA addon lane working across
+    # layouts; MISRA_ADDON_PATH overrides the search explicitly.
+    _ADDON_SEARCH_SUBDIRS = (
+        ("..", "share", "cppcheck", "addons"),
+        ("share", "cppcheck", "addons"),
+        ("addons",),
+        ("..", "addons"),
+    )
+
+    def locate_misra_addon(self) -> Optional[str]:
+        """Full path of the MISRA addon (misra.py) for THIS runner's binary,
+        or None when it cannot be located (the bare-name fallback then
+        applies and cppcheck reports the failure honestly)."""
+        override = os.path.expanduser(
+            str(getattr(settings, "MISRA_ADDON_PATH", "") or ""))
+        if override and os.path.isfile(override):
+            return os.path.normpath(override)
+        exe_dir = os.path.dirname(os.path.abspath(self.executable or ""))
+        for sub in self._ADDON_SEARCH_SUBDIRS:
+            cand = os.path.normpath(os.path.join(exe_dir, *sub, "misra.py"))
+            if os.path.isfile(cand):
+                return cand
+        return None
+
     def _check_severity_table(self) -> Dict[str, str]:
         """Query cppcheck's OWN ``--errorlist`` for the real severity of every
         check id it can produce under THIS installed binary -- grounded in the
@@ -100,10 +128,11 @@ class CppcheckRunner:
         # addon. --enable=all surfaces dataflow defects (null deref, int overflow,
         # leaks) that the MISRA addon alone does not. (Measured: addon-only missed
         # CWE-190/CWE-476; --enable=all catches them.)
+        addon_path = self.locate_misra_addon()
         cmd = [
             self.executable,
             "--enable=warning,style,performance,portability",
-            "--addon=misra",
+            f"--addon={addon_path}" if addon_path else "--addon=misra",
             "--inconclusive",
             # Deeper value-flow analysis (cppcheck 2.11+) — catches more dataflow
             # defects (UAF, double-free, OOB, leaks) at some extra runtime cost.
