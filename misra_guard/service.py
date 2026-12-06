@@ -370,7 +370,15 @@ def analyze(source_path: str,
     if source_tus and not os.environ.get("ECU_SENTINEL_CPPCHECK_DISABLE"):
         try:
             from misra_guard import cppcheck_integration as _cppcheck
-            _cc = _cppcheck.analyze_files(source_tus, std=target_standard)
+            _libs = [s.strip() for s in os.environ.get(
+                "ECU_SENTINEL_CPPCHECK_LIBRARIES", "").split(",") if s.strip()]
+            _cc = _cppcheck.analyze_files(
+                source_tus, std=target_standard,
+                libraries=(_libs or None),
+                platform=(os.environ.get("ECU_SENTINEL_CPPCHECK_PLATFORM")
+                          or None),
+                inconclusive=os.environ.get(
+                    "ECU_SENTINEL_CPPCHECK_INCONCLUSIVE") == "1")
             cppcheck_payload = _cc.to_payload()
             engine_status["cppcheck"] = {
                 "status": "ok" if not _cc.errors else "unavailable",

@@ -12,7 +12,8 @@ There is no premium addon and none is claimed. The runtime rule catalog is
 derived from the installed engine via ``cppcheck --errorlist``; advisory
 standards attribution comes from the project's own bindings
 (``misra_guard/data/standards_bindings.json``), not from a vendor
-knowledge base.
+knowledge base.  The pure regex-tier supplement (``pure_analyzers``) is a
+port-only component and is not part of this community integration.
 """
 from __future__ import annotations
 
@@ -167,12 +168,13 @@ def _parse_xml_v2(text: str) -> List[Dict[str, Any]]:
     return findings
 
 
-def analyze(target: str, std: str = "c11",
+def analyze(target, std: str = "c11",
             standards: Optional[List[str]] = None,
             inconclusive: bool = False,
             libraries: Optional[List[str]] = None,
+            platform: Optional[str] = None,
             timeout: float = 600.0) -> CppcheckAnalysis:
-    """Scan one file/folder with the installed cppcheck engine."""
+    """Scan one file/folder/list with the installed cppcheck engine."""
     import time as _time
 
     out = CppcheckAnalysis()
@@ -186,6 +188,8 @@ def analyze(target: str, std: str = "c11",
             "--enable=warning,style,performance,portability", "--quiet"]
     if inconclusive:
         argv.append("--inconclusive")
+    if platform:
+        argv.append(f"--platform={platform}")
     for lib in (libraries or []):
         argv.append(f"--library={lib}")
     targets = target if isinstance(target, (list, tuple)) else [target]
@@ -224,13 +228,18 @@ def analyze(target: str, std: str = "c11",
 
 
 def analyze_files(files: List[str], std: str = "c11",
-                  standards: Optional[List[str]] = None) -> CppcheckAnalysis:
+                  standards: Optional[List[str]] = None,
+                  libraries: Optional[List[str]] = None,
+                  platform: Optional[str] = None,
+                  inconclusive: bool = False) -> CppcheckAnalysis:
     """Scan an explicit file list (the product's loaded TU inventory)."""
     if not files:
         out = CppcheckAnalysis()
         out.errors.append("no source files loaded")
         return out
-    return analyze([str(f) for f in files], std=std, standards=standards)
+    return analyze([str(f) for f in files], std=std, standards=standards,
+                   libraries=libraries, platform=platform,
+                   inconclusive=inconclusive)
 
 
 __all__ = ["engine_available", "port_available", "version",
