@@ -1,0 +1,9 @@
+{
+  "_comment": "Copy to config/approval_roles.json (or point ECU_APPROVAL_ROLES at it) to grant approval roles. Keys are OS account ids (lower-case, a-z 0-9 . _ @ + -); values are one of viewer|security|code_owner|release|qa|ci|legal. This file is the LOCAL ADMIN's assertion of who may approve - the OS user is not cryptographically authenticated, so treat it as a local-desktop control, not a server credential. An id absent from this map (or a missing file) resolves to role viewer / authenticated=false, so scan and preview work but approve/merge/close are refused. The _comment key is ignored (not a valid role).",
+  "alice": "security",
+  "bob": "code_owner",
+  "carol": "release",
+  "dave": "qa",
+  "ci-bot": "ci",
+  "erin": "legal"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "prover-cfg-v1",
+  "name": "ovfl_red",
+  "description": "OVFL golden: y = x + x with x = 2000000000 pins y to the single value 4000000000, which lies entirely outside the signed 32-bit range [-2147483648, 2147483647]; the overflow happens on EVERY reaching path (expected red, per the red semantics: violation proven reachable on all paths).",
+  "functions": {
+    "ovfl_red": {
+      "params": [],
+      "locals": ["x", "y"],
+      "entry": "B0",
+      "blocks": {
+        "B0": {
+          "ops": [
+            {"op": "assign", "target": "x",
+             "value": {"expr": "const", "value": 2000000000}},
+            {"op": "assign", "target": "y",
+             "value": {"expr": "binop", "opr": "+",
+                       "left": {"expr": "var", "name": "x"},
+                       "right": {"expr": "var", "name": "x"}}}
+          ],
+          "succs": ["B1"]
+        },
+        "B1": {
+          "ops": [
+            {"op": "check", "id": "ovfl_add", "kind": "ovfl",
+             "expr": {"expr": "var", "name": "y"}, "bits": 32, "signed": true},
+            {"op": "halt"}
+          ],
+          "succs": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "_readme": "이 파일을 config/llm_local.json 으로 복사하고 키를 채우세요 (gitignored — 절대 커밋/배포 금지). Z.ai Start/Pro 코딩 플랜 구독키는 base_url이 반드시 아래 코딩 엔드포인트여야 합니다 — 표준 paas 엔드포인트에서는 인증 실패. 종량제 API 키라면 base_url을 https://api.z.ai/api/paas/v4 로.",
+  "api_key": "<Z.ai 코딩 플랜 API 키>",
+  "base_url": "https://api.z.ai/api/coding/paas/v4",
+  "model": "glm-5.3-flash"
+}

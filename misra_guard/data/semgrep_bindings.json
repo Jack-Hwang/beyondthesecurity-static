@@ -1,0 +1,5393 @@
+{
+ "schema": "bts-semgrep-bindings-1",
+ "generated_from_schema": "bts-semgrep-index-1",
+ "source": "semgrep-community",
+ "license": "LGPL-2.1 (rule metadata only; no pattern text copied)",
+ "bindings": [
+  {
+   "checker_id": "contains-bidirectional-characters",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "double-free",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-415"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "function-use-after-free",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-416"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "info-leak-on-non-formated-string",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-532"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-use-gets-fn",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-676"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-use-memset",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-14"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-use-printf-fn",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-134"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-use-scanf-fn",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-676"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-use-strcat-fn",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-676"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-use-string-copy-fn",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-676"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-use-strtok-fn",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-676"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "random-fd-exhaustion",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-774"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-after-free",
+   "lang": "c",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-416"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "anonymous-ldap-bind",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-287"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "anthropic-hardcoded-api-key-java",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-implementing-custom-digests",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "bad-hexa-conversion",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-704"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "blowfish-insufficient-key-size",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "bypass-tls-verification",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "bypass-tls-verification",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cbc-padding-oracle",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "command-injection-formatted-runtime-call",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "command-injection-process-builder",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "contains-bidirectional-characters",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cookie-issecure-false",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cookie-missing-httponly",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1004"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cookie-missing-secure-flag",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-614"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cookie-setSecure",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "crlf-injection-logs",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-93"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-groovy-shell",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "default-resteasy-provider-abuse",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "defaulthttpclient-is-deprecated",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "des-is-deprecated",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "desede-is-deprecated",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "disallow-old-tls-versions1",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "disallow-old-tls-versions2",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "do-privileged-use",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-269"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "documentbuilderfactory-disallow-doctype-decl-false",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "documentbuilderfactory-disallow-doctype-decl-missing",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "documentbuilderfactory-external-general-entities-true",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "documentbuilderfactory-external-parameter-entities-true",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "ecb-cipher",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "el-injection",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "find-sql-string-concatenation",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "formatted-sql-string",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "ftp-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "gcm-detection",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-323"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "gcm-nonce-reuse",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-323"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "gemini-hardcoded-api-key-java",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "hibernate-sqli",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "http-components-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "http-response-splitting",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-113"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "httpclient-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "httpget-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "httpservlet-path-traversal",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-22"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "httpurlconnection-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hostname-verifier",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-295"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-jms-deserialization",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-resteasy-deserialization",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-smtp-connection",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-297"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-trust-manager",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-295"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jackson-unsafe-deserialization",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "java-jwt-decode-without-verify",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-345"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "java-jwt-hardcoded-secret",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "java-jwt-none-alg",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "java-pattern-from-string-parameter",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1333"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "java-reverse-shell",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jax-rs-path-traversal",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-22"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jdbc-sql-formatted-string",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jdbc-sqli",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jdo-sqli",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jjwt-none-alg",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jpa-sqli",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "ldap-entry-poisoning",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-90"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "ldap-injection",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-90"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "llm-api-key-in-source-java",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "md5-used-as-password",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mongodb-nosqli",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-943"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "no-direct-response-writer",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "no-null-cipher",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "no-static-initialization-vector",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-329"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "object-deserialization",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "ognl-injection",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-hardcoded-api-key-java",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "overly-permissive-file-permission",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-276"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "permissive-cors",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-183"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "rsa-no-padding",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "saxparserfactory-disallow-doctype-decl-missing",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "script-engine-injection",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "seam-log-injection",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "server-dangerous-class-deserialization",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "server-dangerous-object-deserialization",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "servletresponse-writer-xss",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "socket-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "spel-injection",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "spring-csrf-disabled",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-352"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "spring-ftp-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "spring-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "spring-sqli",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "spring-unvalidated-redirect",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-601"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-cmd-from-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-env-from-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-454"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-file-path",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-23"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-html-string",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-ldapi-from-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-90"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-session-from-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-501"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-sql-from-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-sql-string",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-sql-string",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-sqli",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-system-command",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-url-host",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-918"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-xpath-from-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-643"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "telnet-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tls-renegotiation",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "transformerfactory-dtds-not-disabled",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "turbine-sqli",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "unencrypted-socket",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "unirest-http-request",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "unrestricted-request-mapping",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-352"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "unsafe-reflection",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-470"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "unvalidated-redirect",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-601"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "url-rewriting",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-200"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-aes-ecb",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-blowfish",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-default-aes",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-md5",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-328"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-md5-digest-utils",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-328"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-rc2",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-rc4",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-sha1",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-328"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-sha224",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-328"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-of-weak-rsa-key",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-snakeyaml-constructor",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "vertx-sqli",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "weak-random",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-330"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "weak-ssl-context",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "xml-decoder",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "xmlinputfactory-external-entities-enabled",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "xmlinputfactory-possible-xxe",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "xssrequestwrapper-is-insecure",
+   "lang": "java",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "agent-unbounded-loop-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-835"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "aiopg-sqli",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "anthropic-hardcoded-api-key-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "anthropic-missing-max-tokens-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-770"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "anthropic-missing-metadata-user-id-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-778"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "anthropic-missing-refusal-check-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1188"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "anthropic-missing-system-prompt-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1188"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "anthropic-no-error-handling",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-754"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "anthropic-user-input-in-system-prompt-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-77"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "asyncpg-sqli",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-bind-to-all-interfaces",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-200"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-cPickle",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-dill",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-insecure-deserialization",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-jsonpickle",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-mark-safe",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-pickle",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-pyyaml-load",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-query-set-extra",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-raw-sql",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-shelve",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-sqlalchemy-text",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid-unsafe-ruamel",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid_app_run_with_bad_host",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-668"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid_hardcoded_config_DEBUG",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-489"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid_hardcoded_config_ENV",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-489"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid_hardcoded_config_SECRET_KEY",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-489"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid_hardcoded_config_TESTING",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-489"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid_send_file_without_path_sanitization",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-73"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "avoid_using_app_run_directly",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-668"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "class-extends-safestring",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cohere-hardcoded-api-key-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cohere-missing-safety-mode-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1188"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cohere-no-error-handling",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-754"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cohere-safety-mode-off-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1188"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "cohere-user-input-in-system-prompt-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-77"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "command-injection-os-system",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "contains-bidirectional-characters",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "context-autoescape-off",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "crypto-mode-without-authentication",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "crypto-mode-without-authentication",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "csv-writer-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1236"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "csv-writer-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1236"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "custom-expression-as-sql",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-annotations-usage",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-asyncio-create-exec",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-asyncio-create-exec-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-asyncio-create-exec-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-asyncio-exec",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-asyncio-exec-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-asyncio-exec-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-asyncio-shell",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-asyncio-shell-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-asyncio-shell-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-globals-use",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-96"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-interactive-code-run",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-interactive-code-run-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-interactive-code-run-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-os-exec",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-os-exec-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-os-exec-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-spawn-process",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-spawn-process",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-spawn-process-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-spawn-process-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-subinterpreters-run-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-subinterpreters-run-string-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-subinterpreters-run-string-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-subprocess-use",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-subprocess-use",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-subprocess-use-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-subprocess-use-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-system-call",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-system-call",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-system-call-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-system-call-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-template-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-96"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-testcapi-run-in-subinterp",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-testcapi-run-in-subinterp-audit",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dangerous-testcapi-run-in-subinterp-tainted-env-args",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "debug-enabled",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-489"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "direct-use-of-httpresponse",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "direct-use-of-jinja2",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "directly-returned-format-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "disabled-cert-validation",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-295"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "disabled-cert-validation",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-295"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "django-secure-set-cookie",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-614"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "django-using-request-post-after-is-valid",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-20"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "docker-arbitrary-container-run",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-250"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dynamic-urllib-use-detected",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-939"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "dynamodb-filter-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-943"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "empty-aes-key",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-310",
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "eval-detected",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "eval-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "exec-detected",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "exec-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "explicit-unescape-with-markup",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "extends-custom-expression",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "filter-with-is-safe",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "flask-api-method-string-format",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-134"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "flask-cors-misconfiguration",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-942"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "flask-url-for-external-true",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-673"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "flask-wtf-csrf-disabled",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-352"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "formathtml-fstring-parameter",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "formatted-sql-query",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "formatted-string-bashoperator",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "gemini-hardcoded-api-key-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "gemini-missing-safety-settings-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1188"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "gemini-missing-system-instruction-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1188"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "gemini-no-error-handling",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-754"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "gemini-user-input-in-system-prompt-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-77"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "global-autoescape-off",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "globals-as-template-context",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-96"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "globals-misuse-code-execution",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-96"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "hardcoded-password-default-argument",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "hardcoded-token",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "hashids-with-django-secret",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "hashids-with-flask-secret",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "hooks-no-input-validation-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1287"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "hooks-path-traversal-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-22"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "hooks-sensitive-file-access-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-538"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "host-header-injection-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-20"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "html-magic-method",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "html-safe",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "http-not-https-connection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "httpsconnection-detected",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-295"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "huggingface-hardcoded-api-key-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "huggingface-no-error-handling",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-754"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "incorrect-autoescape-disabled",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-116"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-cipher-algorithm-arc4",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-cipher-algorithm-blowfish",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-cipher-algorithm-blowfish",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-cipher-algorithm-des",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-cipher-algorithm-idea",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-cipher-algorithm-rc2",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-cipher-algorithm-rc4",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-cipher-algorithm-xor",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-cipher-mode-ecb",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-deserialization",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-file-permissions",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-276"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hash-algorithm-md2",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hash-algorithm-md4",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hash-algorithm-md5",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hash-algorithm-md5",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hash-algorithm-md5",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hash-algorithm-sha1",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hash-algorithm-sha1",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hash-algorithm-sha1",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-hash-function",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-openerdirector-open",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-openerdirector-open-ftp",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-request-object",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-request-object-ftp",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-urlopen",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-urlopen-ftp",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-urlopener-open",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-urlopener-open-ftp",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-urlopener-retrieve",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-urlopener-retrieve-ftp",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-urlretrieve",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-urlretrieve-ftp",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insecure-uuid-version",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-330"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insufficient-dsa-key-size",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insufficient-dsa-key-size",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insufficient-ec-key-size",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insufficient-rsa-key-size",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "insufficient-rsa-key-size",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jwt-python-exposed-credentials",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-522"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jwt-python-exposed-data",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-522"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jwt-python-hardcoded-secret",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-522"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "jwt-python-none-alg",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "langchain-dangerous-exec-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "listen-eval",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "llm-api-key-in-source-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "llm-output-to-exec-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-94"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "locals-as-template-context",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-96"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "make-response-with-unknown-content",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mako-templates-detected",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "marshal-usage",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mass-assignment",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-915"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mcp-command-injection-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mcp-credential-in-response-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-522"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mcp-ssrf-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-918"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mcp-typosquatted-tool-name-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1357"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mcp-unsanitized-return-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-116"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "md5-used-as-password",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "missing-autoescape-disabled",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-116"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "missing-throttle-config",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-770"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mistral-hardcoded-api-key-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mistral-missing-moderation",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1188"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mistral-missing-safe-prompt-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1188"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mistral-no-error-handling",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-754"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mistral-user-input-in-system-prompt-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-77"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mongo-client-bad-auth",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-477"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "multiprocessing-recv",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "mysql-sqli",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "nan-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-704"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "nan-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-704"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "no-auth-over-http",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-523"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "no-csrf-exempt",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-352"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "no-set-ciphers",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "non-literal-import",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-706"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "open-redirect",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-601"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "open-redirect",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-601"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-hardcoded-api-key-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-798"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-missing-max-tokens-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1188"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-missing-moderation",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-77"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-missing-moderation-check",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-252"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-missing-refusal-check-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-252"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-missing-safety-identifier-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-778"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-missing-system-message-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-77"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-missing-user-parameter-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-778"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-no-error-handling",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-252"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "openai-user-input-in-system-prompt-python",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-77"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "os-system-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "paramiko-exec-command",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "paramiko-implicit-trust-host-key",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-322"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "password-empty-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-521"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "path-traversal-file-name",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-22"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "path-traversal-join",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-22"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "path-traversal-open",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-22"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "path-traversal-open",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-22"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pg8000-sqli",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "psycopg-sqli",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "psycopg-sqli",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pymssql-sqli",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pymysql-sqli",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-authtkt-cookie-httponly-unsafe-default",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1004"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-authtkt-cookie-httponly-unsafe-value",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1004"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-authtkt-cookie-samesite",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1275"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-authtkt-cookie-secure-unsafe-default",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-614"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-authtkt-cookie-secure-unsafe-value",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-614"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-csrf-check-disabled",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-352"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-csrf-check-disabled-globally",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-352"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-csrf-origin-check-disabled",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-352"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-csrf-origin-check-disabled-globally",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-352"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-direct-use-of-response",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-set-cookie-httponly-unsafe-default",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1004"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-set-cookie-httponly-unsafe-value",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1004"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-set-cookie-samesite-unsafe-default",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1275"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-set-cookie-samesite-unsafe-value",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1275"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-set-cookie-secure-unsafe-default",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-614"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-set-cookie-secure-unsafe-value",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-614"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "pyramid-sqlalchemy-sql-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "python-logger-credential-disclosure",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-532"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "python-reverse-shell",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-553"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "raw-html-format",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "raw-html-format",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "reflected-data-httpresponse",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "reflected-data-httpresponsebadrequest",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "regex_dos",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1333"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "render-template-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-96"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "request-data-fileresponse",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-22"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "request-data-write",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-93"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "request-session-http-in-with-context",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "request-session-with-http",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "request-with-http",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "require-encryption",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "response-contains-unsanitized-input",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "secure-set-cookie",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-614"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "sha224-hash",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-327"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "sql-injection-db-cursor-execute",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "sql-injection-using-extra-where",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "sql-injection-using-raw",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "sql-injection-using-rawsql",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "sqlalchemy-execute-raw-query",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "sqlalchemy-sql-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "sqlalchemy-sqli",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "ssl-wrap-socket-is-deprecated",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "ssrf-injection-requests",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-918"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "ssrf-injection-urllib",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-918"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "ssrf-requests",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-918"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "string-concat",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "subprocess-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "subprocess-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "subprocess-list-passed-as-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "subprocess-shell-true",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-78"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "system-wildcard-detected",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-155"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-code-exec",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-html-response",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-html-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-pickle-deserialization",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-502"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-sql-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-89"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-sql-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-915"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-sql-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-704"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-url-host",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-918"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "tainted-url-host",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-918"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "telnetlib",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "twiml-injection",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-91"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "unescaped-template-extension",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-79"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "unvalidated-password",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-521"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "unverified-jwt-decode",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-287"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "unverified-ssl-context",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-295"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-defused-xml",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-defused-xml-parse",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-611"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-defused-xmlrpc",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-776"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-defusedcsv",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-1236"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-ftp-tls",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-319"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "use-none-for-password-default",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-521"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "user-eval",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "user-eval-format-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "user-exec",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "user-exec-format-string",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-95"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "weak-ssl-version",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-326"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "wildcard-cors",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-942"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "xss-html-email-body",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-74"
+     ]
+    }
+   ]
+  },
+  {
+   "checker_id": "xss-send-mail-html-message",
+   "lang": "python",
+   "standards": [
+    {
+     "std": "CWE",
+     "rules": [
+      "CWE-74"
+     ]
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "rows_seen": 574,
+  "bindings": 448,
+  "distinct_cwes": 82,
+  "duplicate_rule_lang_rows": 24,
+  "rows_without_cwe": 126
+ },
+ "honesty": "CWE codes come from the upstream rules' own metadata; the absence of a CWE is recorded as an absent binding, never inferred from the rule message."
+}

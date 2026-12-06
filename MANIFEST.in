@@ -1,0 +1,5 @@
+include LICENSE README.md CHANGELOG.md
+recursive-include verifier/data *.json
+recursive-include misra_guard/data *.json
+recursive-include examples *.c
+recursive-exclude * __pycache__ *

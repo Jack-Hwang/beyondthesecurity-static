@@ -1,0 +1,1629 @@
+{
+  "schema_version": 1,
+  "description": "Standards 1:N binding table: platform checker id -> standard rules. Re-authored from public standard names (MISRA C:2012, MISRA C++:2008, MISRA C++:2023, CERT C, ISO/IEC 17961, JSF AV C++, AUTOSAR C++14), anchored on the platform's own checker catalogs (misra_guard.cwe_catalog, misra_guard.clang_sa, misra_guard.tools.misra_c_2012). INTEG STEP3 continuation added the PCI-DSS-4 and SWIFT-CSP security profiles and extended existing checkers' MISRA C:2012 / CERT C / MISRA C++:2023 mappings; no invented checker ids, no third-party binding data copied.",
+  "authoring": {
+    "checker_enumeration": [
+      "misra_guard.cwe_catalog.CWE_CATALOG",
+      "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "misra_guard.tools.misra_c_2012.native_rule_ids()"
+    ],
+    "rule_ids_verified_against_platform_catalogs": [
+      "misramd/misra_c_2012_analyzer.json",
+      "misramd/part1/misra_cpp_2023_analyzer.json",
+      "misramd/autosar_cpp14_analyzer.json"
+    ],
+    "standards_without_platform_catalog": [
+      "MISRA C++:2008",
+      "CERT C extras beyond cwe_catalog's cert_c column",
+      "ISO/IEC 17961",
+      "JSF AV C++"
+    ],
+    "cert_c_extras_added_in_integ_step3": [
+      "INT31-C (integer conversions losing data)",
+      "MEM50-C (do not access freed memory)",
+      "ARR36-C (pointer arithmetic across different objects)",
+      "STR37-C (character-handling function argument domain)"
+    ],
+    "profile_scope_honesty": "PCI-DSS-4 and SWIFT-CSP profile descriptions record, per profile, which standard controls are PROCESS controls with no bound checker (crypto key management, logging/audit, access control, build-artefact signing, segregation of duties); profiles claim detection coverage only for checker-backed classes."
+  },
+  "checkers": [
+    {
+      "checker_id": "CWE-119",
+      "title": "Improper Restriction of Memory Buffer",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "ARR36-C",
+            "ARR38-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "18.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "arrref"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-120",
+      "title": "Buffer Copy without Size Check (Classic Overflow)",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "STR31-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "18.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "arrref"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-125",
+      "title": "Out-of-bounds Read",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "ARR30-C",
+            "ARR38-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "18.1"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "8.7.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "arrref"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-131",
+      "title": "Incorrect Calculation of Buffer Size",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MEM35-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "18.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-134",
+      "title": "Uncontrolled Format String",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "FIO30-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.6"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-190",
+      "title": "Integer Overflow or Wraparound",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "INT30-C",
+            "INT31-C",
+            "INT32-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "10.1",
+            "10.3",
+            "10.4",
+            "10.8",
+            "12.2",
+            "12.4"
+          ]
+        },
+        {
+          "standard": "AUTOSAR C++14",
+          "rules": [
+            "A4-7-1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "intovf"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-20",
+      "title": "Improper Input Validation",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "ERR34-C"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-362",
+      "title": "Race Condition",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "CON43-C"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-369",
+      "title": "Divide By Zero",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "INT33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "Dir 4.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "divzero"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-401",
+      "title": "Missing Release of Memory (Leak)",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MEM31-C",
+            "MEM32-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.3",
+            "22.1"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2008",
+          "rules": [
+            "18-4-1"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "21.6.1",
+            "21.6.2"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-416",
+      "title": "Use After Free",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MEM30-C",
+            "MEM34-C",
+            "MEM50-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "18.6",
+            "21.3",
+            "22.2"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2008",
+          "rules": [
+            "18-4-1"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "21.6.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "accfree"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-457",
+      "title": "Use of Uninitialized Variable",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "9.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "uninitread"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-476",
+      "title": "NULL Pointer Dereference",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP34-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "11.9",
+            "14.4"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "7.11.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "nullref"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-563",
+      "title": "Assignment to Variable without Use (Dead Store)",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MSC13-C"
+          ]
+        },
+        {
+          "standard": "AUTOSAR C++14",
+          "rules": [
+            "A0-1-1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-662",
+      "title": "Improper Synchronization",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "CON44-C"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-676",
+      "title": "Use of Potentially Dangerous Function",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MSC24-C",
+            "MSC34-C",
+            "STR37-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.6",
+            "21.8"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-758",
+      "title": "Reliance on Undefined Behavior",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MSC15-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "11.4",
+            "Dir 4.1"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "4.6.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-77",
+      "title": "Command Injection",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "ENV33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.8"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-78",
+      "title": "OS Command Injection",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "ENV33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.8"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-787",
+      "title": "Out-of-bounds Write",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "ARR30-C",
+            "ARR38-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "18.1"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "8.7.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "arrref"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "CWE-89",
+      "title": "SQL Injection",
+      "source": "misra_guard.cwe_catalog.CWE_CATALOG",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "STR02-C"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.CallAndMessage",
+      "title": "checker warns on calls passing undefined or null where defined values are required",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "9.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.DivideZero",
+      "title": "checker warns on division by a value proven zero",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "INT33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "Dir 4.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "divzero"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.NonNullParamChecker",
+      "title": "checker warns on null passed to a _Nonnull parameter",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP34-C"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "nullref"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.NullDereference",
+      "title": "checker warns on dereference of a null pointer",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP34-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "11.9",
+            "14.4"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "7.11.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "nullref"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.StackAddressEscape",
+      "title": "checker warns on addresses escaping a dead stack frame",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "18.6"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "6.8.2"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.UndefinedBinaryOperatorResult",
+      "title": "checker warns on operands where the result is undefined",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP30-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "Dir 4.1"
+          ]
+        },
+        {
+          "standard": "AUTOSAR C++14",
+          "rules": [
+            "A5-0-1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.uninitialized.Assign",
+      "title": "checker warns on assignment of an uninitialized value",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "9.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "uninitread"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.uninitialized.Branch",
+      "title": "checker warns on branching on an uninitialized value",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "9.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "uninitread"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.uninitialized.CapturedBlockVariable",
+      "title": "checker warns on capturing an uninitialized variable",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "9.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "core.uninitialized.UndefReturn",
+      "title": "checker warns on returning an uninitialized value",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "EXP33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "9.1"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "uninitread"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "cplusplus.NewDelete",
+      "title": "checker warns on uses of freed memory (new/delete)",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MEM34-C"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2008",
+          "rules": [
+            "18-4-1"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "21.6.1"
+          ]
+        },
+        {
+          "standard": "AUTOSAR C++14",
+          "rules": [
+            "A18-5-2"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "cplusplus.NewDeleteLeaks",
+      "title": "checker warns on leaked new allocations",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MEM31-C"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2008",
+          "rules": [
+            "18-4-1"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "21.6.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "deadcode.DeadStores",
+      "title": "checker warns on assignments never read afterwards",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MSC13-C"
+          ]
+        },
+        {
+          "standard": "AUTOSAR C++14",
+          "rules": [
+            "A0-1-1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "security.insecureAPI.UncheckedReturn",
+      "title": "checker warns on ignored returns of security-relevant calls",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "ERR33-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "17.7"
+          ]
+        },
+        {
+          "standard": "AUTOSAR C++14",
+          "rules": [
+            "A0-1-2"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "security.insecureAPI.getpw",
+      "title": "checker warns on the deprecated getpw() buffer API",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MSC24-C"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "security.insecureAPI.gets",
+      "title": "checker warns on gets(), which cannot be bounded",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MSC34-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.6"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "security.insecureAPI.strcpy",
+      "title": "checker warns on unbounded strcpy (security.insecureAPI)",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "STR31-C",
+            "STR32-C"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "arrref"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "security.insecureAPI.strcpy_chk",
+      "title": "checker warns on strcpy crossing __strcpy_chk bounds",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "STR31-C"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "unix.Malloc",
+      "title": "checker warns on leaked allocations and bad frees",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MEM31-C",
+            "MEM34-C"
+          ]
+        },
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.3"
+          ]
+        },
+        {
+          "standard": "ISO/IEC 17961",
+          "rules": [
+            "accfree"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "unix.MallocSizeof",
+      "title": "checker warns on malloc sized by the wrong sizeof",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MEM35-C"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "unix.MismatchedDeallocator",
+      "title": "checker warns on freeing with the wrong deallocator",
+      "source": "misra_guard.clang_sa.CHECKER_CWE_MAP",
+      "standards": [
+        {
+          "standard": "CERT C",
+          "rules": [
+            "MEM31-C"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2008",
+          "rules": [
+            "18-4-1"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "21.6.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 13.3",
+      "title": "A full expression containing an increment (++) or decrement (--) operator should hav e no other potential side eff ects other than that caused by the increment or decrement operator",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "13.3"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 15.1",
+      "title": "The goto statement should not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "15.1"
+          ]
+        },
+        {
+          "standard": "JSF AV C++",
+          "rules": [
+            "AV Rule 108"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 15.5",
+      "title": "A function should have a single point of exit at the end",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "15.5"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 15.7",
+      "title": "All if … else if constructs shall be terminated with an else statement",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "15.7"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 16.3",
+      "title": "An unconditional break statement shall terminate every switch-clause",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "16.3"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 16.4",
+      "title": "Every switch statement shall have a default label",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "16.4"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 16.5",
+      "title": "A default label shall appear as either the first or the last switch label of a switch statement",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "16.5"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 16.6",
+      "title": "Every switch statement shall have at least two switch-clauses",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "16.6"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 17.1",
+      "title": "The features of <stdarg.h> shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "17.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 17.7",
+      "title": "The value returned by a function having non-void return type shall be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "17.7"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 18.8",
+      "title": "Variable-length array types shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "18.8"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 19.1",
+      "title": "An object shall not b e assigned or copied to an overlapping object",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "19.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 2.6",
+      "title": "A function should not contain unused l abel declarations",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "2.6"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 2.7",
+      "title": "There should be no unused parameters i n functions",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "2.7"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 20.1",
+      "title": "#include directiv es should only be preceded by preprocessor directives or comments",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "20.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 20.10",
+      "title": "The # and ## preprocessor operators should not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "20.10"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 20.2",
+      "title": "The ', \" or \\ cha racters and the /* or // character sequences shall not occur in a header file name",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "20.2"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 20.3",
+      "title": "The #include dire ctive shall be followed by either a <filename> or \"filename\" sequence",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "20.3"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 20.4",
+      "title": "A macro shall not be defined with the same name as a keyword",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "20.4"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 20.5",
+      "title": "#undef should not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "20.5"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 20.7",
+      "title": "Expressions resulting fromthe expansion of macro parameters shall be enclosed in parentheses",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "20.7"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.10",
+      "title": "The Standard Library time and date functions shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.10"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.11",
+      "title": "The standard header file <tgmath.h> shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.11"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.12",
+      "title": "The exception handling features of <fenv.h> should not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.12"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.2",
+      "title": "A reserved identifier or macro name shall not be declared",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.2"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.21",
+      "title": "",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.21"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.24",
+      "title": "",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.24"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.3",
+      "title": "The memory allocation and deallocation functions of <stdlib.h> shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.3"
+          ]
+        },
+        {
+          "standard": "MISRA C++:2023",
+          "rules": [
+            "21.6.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.4",
+      "title": "The standard header file <setjmp.h> shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.4"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.5",
+      "title": "The standard header file <signal.h> shall not beused",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.5"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.6",
+      "title": "The Standard Library input/output functions shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.6"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.7",
+      "title": "The atof, atoi, atol and atoll functions of <stdlib.h> shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.7"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.8",
+      "title": "The library functions abort, exit, getenv and system of <stdlib.h> shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.8"
+          ]
+        },
+        {
+          "standard": "CERT C",
+          "rules": [
+            "ENV33-C"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 21.9",
+      "title": "The lib rary functions bsearch and qsort of <stdlib.h> shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "21.9"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 3.1",
+      "title": "The character sequences /* an d // shall not be used within a comment",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 4.2",
+      "title": "Tr igraphs should not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 7.1",
+      "title": "Octal constants shall not be used",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "7.1"
+          ]
+        }
+      ]
+    },
+    {
+      "checker_id": "Rule 7.3",
+      "title": "The lowercase character “l” shall not be used in a literal suffix",
+      "source": "misra_guard.tools.misra_c_2012.native_rule_ids",
+      "standards": [
+        {
+          "standard": "MISRA C:2012",
+          "rules": [
+            "7.3"
+          ]
+        }
+      ]
+    }
+  ],
+  "profiles": {
+    "CRA-Embedded": {
+      "description": "EU Cyber Resilience Act oriented embedded floor: memory safety, input handling and dangerous-API detection as mandatory detection.",
+      "required_checkers": [
+        "CWE-787",
+        "CWE-125",
+        "CWE-119",
+        "CWE-120",
+        "CWE-131",
+        "CWE-416",
+        "CWE-401",
+        "CWE-476",
+        "CWE-190",
+        "CWE-369",
+        "CWE-457",
+        "CWE-78",
+        "CWE-134",
+        "core.NullDereference",
+        "core.DivideZero",
+        "unix.Malloc",
+        "security.insecureAPI.gets",
+        "Rule 19.1",
+        "Rule 15.7",
+        "Rule 21.3",
+        "Rule 21.6",
+        "Rule 21.8"
+      ],
+      "gate": {
+        "min_checker_coverage": 100.0
+      }
+    },
+    "ISO21434-Automotive": {
+      "description": "ISO/SAE 21434 automotive floor: deterministic MISRA C:2012 native detectors plus integer-safety, concurrency and lifetime classes.",
+      "required_checkers": [
+        "CWE-190",
+        "CWE-369",
+        "CWE-476",
+        "CWE-416",
+        "CWE-787",
+        "CWE-125",
+        "CWE-457",
+        "CWE-362",
+        "CWE-662",
+        "Rule 15.7",
+        "Rule 15.1",
+        "Rule 19.1",
+        "Rule 18.8",
+        "core.StackAddressEscape",
+        "core.UndefinedBinaryOperatorResult",
+        "cplusplus.NewDelete"
+      ],
+      "gate": {
+        "min_checker_coverage": 100.0
+      }
+    },
+    "PCI-DSS-4": {
+      "description": "PCI DSS v4.0 oriented floor mapped honestly to the platform's REAL detection capability: the injection / untrusted-input families behind Req 6.2.4 (CWE-89 SQL injection, CWE-77/78 command injection, CWE-134 format string, CWE-20 input validation), numeric-handling defects relevant to payment code paths (CWE-190, CWE-369), and the memory-safety baseline. Cryptographic key-management (Req 3.6/3.7), logging/audit (Req 10) and access-control (Req 7) are PROCESS controls with no bound checker in this table - recorded here as a gap, never claimed as covered.",
+      "required_checkers": [
+        "CWE-89",
+        "CWE-77",
+        "CWE-78",
+        "CWE-134",
+        "CWE-20",
+        "CWE-190",
+        "CWE-369",
+        "CWE-476",
+        "CWE-416",
+        "CWE-787",
+        "CWE-125",
+        "CWE-457",
+        "core.NullDereference",
+        "core.DivideZero",
+        "security.insecureAPI.gets",
+        "security.insecureAPI.UncheckedReturn"
+      ],
+      "gate": {
+        "min_checker_coverage": 100.0
+      }
+    },
+    "SWIFT-CSP": {
+      "description": "SWIFT CSP (Customer Security Programme) secure-SDLC control mapping, honestly scoped to detectable classes: the memory-safety and injection sets that back CSP control 7.2/8.x secure-development baselines (CWE-787/125/476/416/401/457/190/369/78/89), deterministic MISRA C:2012 native detectors and dangerous-API/unchecked-return checks. Build-artefact checksum and signature verification (CSP 5.1.3) and segregation-of-duties are infrastructure/process controls with no bound checker in this table - recorded as a gap, never claimed as covered.",
+      "required_checkers": [
+        "CWE-787",
+        "CWE-125",
+        "CWE-476",
+        "CWE-416",
+        "CWE-401",
+        "CWE-457",
+        "CWE-190",
+        "CWE-369",
+        "CWE-78",
+        "CWE-89",
+        "Rule 15.7",
+        "Rule 19.1",
+        "Rule 21.3",
+        "Rule 21.8",
+        "cplusplus.NewDelete",
+        "unix.Malloc"
+      ],
+      "gate": {
+        "min_checker_coverage": 100.0
+      }
+    },
+    "default": {
+      "description": "Reduced baseline core-safety subset for exploratory runs (lower coverage floor).",
+      "required_checkers": [
+        "CWE-476",
+        "CWE-190",
+        "CWE-416",
+        "CWE-787",
+        "CWE-457",
+        "core.DivideZero",
+        "core.NullDereference"
+      ],
+      "gate": {
+        "min_checker_coverage": 80.0
+      }
+    }
+  }
+}

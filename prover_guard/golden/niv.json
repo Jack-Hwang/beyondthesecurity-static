@@ -1,0 +1,71 @@
+{
+  "schema": "prover-cfg-v1",
+  "name": "niv",
+  "description": "NIV golden pair: niv_green proves initialization dominates the read (x = 5 on the only path -> green); niv_orange initializes x only on the flag >= 1 branch, so the read may see an uninitialized variable (expected orange, not red: the other branch is well-defined).",
+  "functions": {
+    "niv_green": {
+      "params": [],
+      "locals": ["x"],
+      "entry": "B0",
+      "blocks": {
+        "B0": {
+          "ops": [
+            {"op": "assign", "target": "x", "value": {"expr": "const", "value": 5}}
+          ],
+          "succs": ["B1"]
+        },
+        "B1": {
+          "ops": [
+            {"op": "check", "id": "niv_read", "kind": "niv",
+             "var": "x"}
+          ],
+          "succs": []
+        }
+      }
+    },
+    "niv_orange": {
+      "params": ["flag"],
+      "locals": ["x"],
+      "entry": "B0",
+      "blocks": {
+        "B0": {
+          "ops": [],
+          "succs": ["B1", "B2"]
+        },
+        "B1": {
+          "ops": [
+            {"op": "assume",
+             "cond": {"expr": "cmp", "opr": ">=",
+                      "left": {"expr": "var", "name": "flag"},
+                      "right": {"expr": "const", "value": 1}},
+             "branch": "true"}
+          ],
+          "succs": ["B3"]
+        },
+        "B2": {
+          "ops": [
+            {"op": "assume",
+             "cond": {"expr": "cmp", "opr": ">=",
+                      "left": {"expr": "var", "name": "flag"},
+                      "right": {"expr": "const", "value": 1}},
+             "branch": "false"}
+          ],
+          "succs": ["B4"]
+        },
+        "B3": {
+          "ops": [
+            {"op": "assign", "target": "x", "value": {"expr": "const", "value": 1}}
+          ],
+          "succs": ["B4"]
+        },
+        "B4": {
+          "ops": [
+            {"op": "check", "id": "niv_read", "kind": "niv",
+             "var": "x"}
+          ],
+          "succs": []
+        }
+      }
+    }
+  }
+}

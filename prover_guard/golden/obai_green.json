@@ -1,0 +1,56 @@
+{
+  "schema": "prover-cfg-v1",
+  "name": "obai_green",
+  "description": "OBAI golden: a[i] write inside a 0..9 counted loop; the loop condition refines the index interval to [0,9] at every write, so the out-of-bounds access is provably impossible (expected green).",
+  "functions": {
+    "obai_green": {
+      "params": [],
+      "locals": ["i", "a"],
+      "entry": "B0",
+      "blocks": {
+        "B0": {
+          "ops": [
+            {"op": "assign", "target": "i", "value": {"expr": "const", "value": 0}}
+          ],
+          "succs": ["B1"]
+        },
+        "B1": {
+          "ops": [],
+          "succs": ["B2", "B3"]
+        },
+        "B2": {
+          "ops": [
+            {"op": "assume",
+             "cond": {"expr": "cmp", "opr": "<=",
+                      "left": {"expr": "var", "name": "i"},
+                      "right": {"expr": "const", "value": 9}},
+             "branch": "true"}
+          ],
+          "succs": ["B4"]
+        },
+        "B3": {
+          "ops": [
+            {"op": "assume",
+             "cond": {"expr": "cmp", "opr": "<=",
+                      "left": {"expr": "var", "name": "i"},
+                      "right": {"expr": "const", "value": 9}},
+             "branch": "false"}
+          ],
+          "succs": []
+        },
+        "B4": {
+          "ops": [
+            {"op": "check", "id": "obai_1", "kind": "obai",
+             "array": "a", "low": 0, "high": 9,
+             "index": {"expr": "var", "name": "i"}},
+            {"op": "assign", "target": "i",
+             "value": {"expr": "binop", "opr": "+",
+                       "left": {"expr": "var", "name": "i"},
+                       "right": {"expr": "const", "value": 1}}}
+          ],
+          "succs": ["B1"]
+        }
+      }
+    }
+  }
+}

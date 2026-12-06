@@ -1,0 +1,7544 @@
+{
+ "code_metrics_catalog": {
+  "name": "Code Metric",
+  "type": "Metrics",
+  "language": "Ada C C++",
+  "revision": "R2024a",
+  "id": "CODE-METRIC",
+  "sections": [
+   {
+    "name": "PROJECT_METRICS",
+    "checks": [
+     {
+      "id": "FILES",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "ADA_FILES",
+      "language": "Ada 95",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "ADA_LINES_WITHOUT_CMT",
+      "language": "Ada 95",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "INCLUDES",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "AP_CG_CYCLE",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "AP_CG_DIRECT_CYCLE",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "PROG_MAX_STACK",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "PROG_MIN_STACK",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "PSHV",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "UNPSHV",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "PACKAGES",
+      "language": "Ada 95",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "PACKWITH",
+      "language": "Ada 95",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "SUBPWITH",
+      "language": "Ada 95",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     }
+    ]
+   },
+   {
+    "name": "FILE_METRICS",
+    "checks": [
+     {
+      "id": "TOTAL_LINES",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "LINES_WITHOUT_CMT",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "COMF",
+      "language": "C C++",
+      "thresholdMaxValue": "false",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "COMR",
+      "language": "C C++",
+      "thresholdMaxValue": "false",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "FCO",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     }
+    ]
+   },
+   {
+    "name": "FUNCTION_METRICS",
+    "checks": [
+     {
+      "id": "FCOMF",
+      "language": "C C++",
+      "thresholdMaxValue": "false",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "FLIN",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "FXLN",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "VG",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "VOCF",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "float",
+      "mappings": []
+     },
+     {
+      "id": "PATH",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "CALLING",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "CALLS",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "NCALLS",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "STMT",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "LEVEL",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "PARAM",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "GOTO",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "RETURN",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "LOCAL_VARS_MAX",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "LOCAL_VARS_MIN",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "LOCAL_VARS",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "LOCAL_STATIC_VARS",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "MAX_STACK",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "MIN_STACK",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     },
+     {
+      "id": "FSC",
+      "language": "C C++",
+      "thresholdMaxValue": "true",
+      "valueType": "integer",
+      "mappings": []
+     }
+    ]
+   }
+  ]
+ },
+ "custom_rules_catalog": {
+  "name": "CUSTOM RULES",
+  "type": "External Standard",
+  "language": "C C++",
+  "revision": "R2023a",
+  "id": "Custom",
+  "sections": [
+   {
+    "name": "1 Files",
+    "checks": [
+     {
+      "id": "1.1",
+      "description": "All source file names must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_1_1"
+       }
+      ]
+     },
+     {
+      "id": "1.2",
+      "description": "All source folder names must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_1_2"
+       }
+      ]
+     },
+     {
+      "id": "1.3",
+      "description": "All include file names must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_1_3"
+       }
+      ]
+     },
+     {
+      "id": "1.4",
+      "description": "All include folder names must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_1_4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "2 Preprocessing",
+    "checks": [
+     {
+      "id": "2.1",
+      "description": "All macros must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_2_1"
+       }
+      ]
+     },
+     {
+      "id": "2.2",
+      "description": "All macro parameters must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_2_2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "3 Typedefs",
+    "checks": [
+     {
+      "id": "3.1",
+      "description": "All integer types must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_3_1"
+       }
+      ]
+     },
+     {
+      "id": "3.2",
+      "description": "All float types must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_3_2"
+       }
+      ]
+     },
+     {
+      "id": "3.3",
+      "description": "All pointer types must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_3_3"
+       }
+      ]
+     },
+     {
+      "id": "3.4",
+      "description": "All array types must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_3_4"
+       }
+      ]
+     },
+     {
+      "id": "3.5",
+      "description": "All function pointer types must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_3_5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "4 Structs",
+    "checks": [
+     {
+      "id": "4.1",
+      "description": "All struct tags must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_4_1"
+       }
+      ]
+     },
+     {
+      "id": "4.2",
+      "description": "All struct type must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_4_2"
+       }
+      ]
+     },
+     {
+      "id": "4.3",
+      "description": "All struct fields must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_4_3"
+       }
+      ]
+     },
+     {
+      "id": "4.4",
+      "description": "All struct bit fields must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_4_4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "5 Classes (C++ rule)",
+    "checks": [
+     {
+      "id": "5.1",
+      "description": "All class names must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_5_1"
+       }
+      ]
+     },
+     {
+      "id": "5.2",
+      "description": "All class types must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_5_2"
+       }
+      ]
+     },
+     {
+      "id": "5.3",
+      "description": "All data members must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_5_3"
+       }
+      ]
+     },
+     {
+      "id": "5.4",
+      "description": "All function members must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_5_4"
+       }
+      ]
+     },
+     {
+      "id": "5.5",
+      "description": "All static data members must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_5_5"
+       }
+      ]
+     },
+     {
+      "id": "5.6",
+      "description": "All static function members must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_5_6"
+       }
+      ]
+     },
+     {
+      "id": "5.7",
+      "description": "All bitfield members must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_5_7"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "6 Enumerations",
+    "checks": [
+     {
+      "id": "6.1",
+      "description": "All enumeration tags must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_6_1"
+       }
+      ]
+     },
+     {
+      "id": "6.2",
+      "description": "All enumeration types must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_6_2"
+       }
+      ]
+     },
+     {
+      "id": "6.3",
+      "description": "All enumeration constants must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_6_3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "7 Functions",
+    "checks": [
+     {
+      "id": "7.1",
+      "description": "All global functions must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_7_1"
+       }
+      ]
+     },
+     {
+      "id": "7.2",
+      "description": "All static functions must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_7_2"
+       }
+      ]
+     },
+     {
+      "id": "7.3",
+      "description": "All function parameters must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_7_3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "8 Constants",
+    "checks": [
+     {
+      "id": "8.1",
+      "description": "All global constants must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_8_1"
+       }
+      ]
+     },
+     {
+      "id": "8.2",
+      "description": "All static constants must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_8_2"
+       }
+      ]
+     },
+     {
+      "id": "8.3",
+      "description": "All local constants must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_8_3"
+       }
+      ]
+     },
+     {
+      "id": "8.4",
+      "description": "All static local constants must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_8_4"
+       }
+      ]
+     },
+     {
+      "id": "8.5",
+      "description": "All floating constants must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_8_5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "9 Variables",
+    "checks": [
+     {
+      "id": "9.1",
+      "description": "All global variables must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_9_1"
+       }
+      ]
+     },
+     {
+      "id": "9.2",
+      "description": "All static variables must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_9_2"
+       }
+      ]
+     },
+     {
+      "id": "9.3",
+      "description": "All local variables must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_9_3"
+       }
+      ]
+     },
+     {
+      "id": "9.4",
+      "description": "All static local variables must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_9_4"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "10 Namespaces (C++ rule)",
+    "checks": [
+     {
+      "id": "10.1",
+      "description": "All namespaces must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_10_1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "11 Class templates (C++ rule)",
+    "checks": [
+     {
+      "id": "11.1",
+      "description": "All class templates must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_11_1"
+       }
+      ]
+     },
+     {
+      "id": "11.2",
+      "description": "All class template parameters must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_11_2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "12 Function templates (C++ rule)",
+    "checks": [
+     {
+      "id": "12.1",
+      "description": "All function templates must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_12_1"
+       }
+      ]
+     },
+     {
+      "id": "12.2",
+      "description": "All function template parameters must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_12_2"
+       }
+      ]
+     },
+     {
+      "id": "12.3",
+      "description": "All function template members must follow the specified pattern.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_12_3"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "20 Style",
+    "checks": [
+     {
+      "id": "20.1",
+      "description": "Source line length must not exceed specified number of characters.",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CUSTOM_20_1"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "defects_catalog": {
+  "name": "Bug Finder Findings",
+  "type": "Coding Standards",
+  "language": "C C++",
+  "revision": "R2023a",
+  "id": "DEFECT",
+  "sections": [
+   {
+    "name": "NUMERICAL",
+    "checks": [
+     {
+      "id": "INT_ZERO_DIV",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INT_ZERO_DIV"
+       }
+      ]
+     },
+     {
+      "id": "FLOAT_ZERO_DIV",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FLOAT_ZERO_DIV"
+       }
+      ]
+     },
+     {
+      "id": "INT_CONV_OVFL",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INT_CONV_OVFL"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FLOAT_TO_INT_CONV_OVFL"
+       }
+      ]
+     },
+     {
+      "id": "UINT_CONV_OVFL",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UINT_CONV_OVFL"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FLOAT_TO_UINT_CONV_OVFL"
+       }
+      ]
+     },
+     {
+      "id": "INT_CONSTANT_OVFL",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INT_CONSTANT_OVFL"
+       }
+      ]
+     },
+     {
+      "id": "UINT_CONSTANT_OVFL",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UINT_CONSTANT_OVFL"
+       }
+      ]
+     },
+     {
+      "id": "SIGN_CHANGE",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIGN_CHANGE"
+       }
+      ]
+     },
+     {
+      "id": "FLOAT_CONV_OVFL",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FLOAT_CONV_OVFL"
+       }
+      ]
+     },
+     {
+      "id": "INT_OVFL",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INT_OVFL"
+       }
+      ]
+     },
+     {
+      "id": "UINT_OVFL",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UINT_OVFL"
+       }
+      ]
+     },
+     {
+      "id": "FLOAT_OVFL",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FLOAT_OVFL"
+       }
+      ]
+     },
+     {
+      "id": "FLOAT_ABSORPTION",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FLOAT_ABSORPTION"
+       }
+      ]
+     },
+     {
+      "id": "INT_STD_LIB",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INT_STD_LIB_MISRA"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INT_STD_LIB_NO_MISRA"
+       }
+      ]
+     },
+     {
+      "id": "FLOAT_STD_LIB",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FLOAT_STD_LIB"
+       }
+      ]
+     },
+     {
+      "id": "SHIFT_NEG",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SHIFT_NEG"
+       }
+      ]
+     },
+     {
+      "id": "SHIFT_OVFL",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SHIFT_OVFL"
+       }
+      ]
+     },
+     {
+      "id": "BAD_PLAIN_CHAR_USE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_PLAIN_CHAR_USE"
+       }
+      ]
+     },
+     {
+      "id": "BITWISE_NEG",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BITWISE_NEG"
+       }
+      ]
+     },
+     {
+      "id": "INT_PRECISION_EXCEEDED",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INT_PRECISION_EXCEEDED"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INT_PRECISION_EXCEEDED_SIZEOF"
+       }
+      ]
+     },
+     {
+      "id": "INVALID_OPERATION_ON_BOOLEAN",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INVALID_OPERATION_ON_BOOLEAN"
+       }
+      ]
+     },
+     {
+      "id": "INT_TO_FLOAT_PRECISION_LOSS",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INT_TO_FLOAT_PRECISION_LOSS"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "STATIC_MEMORY",
+    "checks": [
+     {
+      "id": "OUT_BOUND_ARRAY",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OUT_BOUND_ARRAY"
+       }
+      ]
+     },
+     {
+      "id": "NULL_PTR",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NULL_PTR"
+       }
+      ]
+     },
+     {
+      "id": "OUT_BOUND_PTR",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OUT_BOUND_PTR"
+       }
+      ]
+     },
+     {
+      "id": "FUNC_CAST",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FUNC_CAST"
+       }
+      ]
+     },
+     {
+      "id": "PTR_CAST",
+      "impact": "Medium",
+      "language": "C",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PTR_CAST"
+       }
+      ]
+     },
+     {
+      "id": "LOCAL_ADDR_ESCAPE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_LOCAL_ADDR_ESCAPE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_LOCAL_REFERENCE_ESCAPE_VIA_LAMBDA"
+       }
+      ]
+     },
+     {
+      "id": "MEM_STD_LIB",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MEM_STD_LIB_MISRA"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MEM_STD_LIB_NO_MISRA"
+       }
+      ]
+     },
+     {
+      "id": "STR_STD_LIB",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STR_STD_LIB_CXX_NO_BUFFER_OVERFLOW"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STR_STD_LIB_NO_BUFFER_OVERFLOW_MISRA_21_17"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STR_STD_LIB_NO_BUFFER_OVERFLOW_MISRA_21_18"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STR_STD_LIB_NO_BUFFER_OVERFLOW_NO_MISRA"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STR_STD_LIB_BUFFER_OVERFLOW"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STR_STD_LIB_NARROW_WIDE_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "NULL_PTR_ARITH",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NULL_PTR_ARITH"
+       }
+      ]
+     },
+     {
+      "id": "OBJECT_SIZE_MISMATCH",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OBJECT_SIZE_MISMATCH"
+       }
+      ]
+     },
+     {
+      "id": "PATH_BUFFER_OVERFLOW",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PATH_BUFFER_OVERFLOW"
+       }
+      ]
+     },
+     {
+      "id": "STR_FORMAT_BUFFER_OVERFLOW",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STR_FORMAT_BUFFER_OVERFLOW"
+       }
+      ]
+     },
+     {
+      "id": "STRLIB_BUFFER_OVERFLOW",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STRLIB_BUFFER_OVERFLOW"
+       }
+      ]
+     },
+     {
+      "id": "STRLIB_BUFFER_UNDERFLOW",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STRLIB_BUFFER_UNDERFLOW"
+       }
+      ]
+     },
+     {
+      "id": "PUTENV_AUTO_VAR",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PUTENV_AUTO_VAR"
+       }
+      ]
+     },
+     {
+      "id": "PTR_TO_DIFF_ARRAY",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PTR_TO_DIFF_ARRAY_SUBSTRACTED"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PTR_TO_DIFF_ARRAY_COMPARED"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PTR_TO_DIFF_ARRAY_COMPARED_USING_ALGORITHM"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "DYNAMIC_MEMORY",
+    "checks": [
+     {
+      "id": "FREED_PTR",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FREED_PTR"
+       }
+      ]
+     },
+     {
+      "id": "UNPROTECTED_MEMORY_ALLOCATION",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNPROTECTED_MEMORY_ALLOCATION"
+       }
+      ]
+     },
+     {
+      "id": "DOUBLE_DEALLOCATION",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DOUBLE_DEALLOCATION"
+       }
+      ]
+     },
+     {
+      "id": "BAD_FREE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_FREE"
+       }
+      ]
+     },
+     {
+      "id": "MEM_LEAK",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MEM_LEAK"
+       }
+      ]
+     },
+     {
+      "id": "BAD_DELETE",
+      "impact": "High",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_DELETE"
+       }
+      ]
+     },
+     {
+      "id": "WIN_MISMATCH_DEALLOC",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_WIN_MISMATCH_DEALLOC"
+       }
+      ]
+     },
+     {
+      "id": "ALIGNMENT_CHANGE",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_ALIGNMENT_CHANGE"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "DATA_FLOW",
+    "checks": [
+     {
+      "id": "USELESS_WRITE",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_USELESS_WRITE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_USELESS_WRITE_ZERO"
+       }
+      ]
+     },
+     {
+      "id": "NON_INIT_VAR",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NON_INIT_VAR"
+       }
+      ]
+     },
+     {
+      "id": "NON_INIT_PTR",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NON_INIT_PTR"
+       }
+      ]
+     },
+     {
+      "id": "VAR_SHADOWING",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_VAR_SHADOWING"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_RETURN",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_RETURN"
+       }
+      ]
+     },
+     {
+      "id": "UNREACHABLE",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNREACHABLE"
+       }
+      ]
+     },
+     {
+      "id": "DEAD_CODE",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEAD_CODE_MISRA"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEAD_CODE_NO_MISRA"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEAD_SWITCH_CASE"
+       }
+      ]
+     },
+     {
+      "id": "USELESS_IF",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_USELESS_IF"
+       }
+      ]
+     },
+     {
+      "id": "INFINITE_LOOP",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INFINITE_LOOP"
+       }
+      ]
+     },
+     {
+      "id": "PARTIALLY_ACCESS_ARRAY",
+      "impact": "Low",
+      "deprecated": "true",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": []
+     },
+     {
+      "id": "PARTIALLY_ACCESSED_ARRAY",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PARTIALLY_ACCESSED_ARRAY"
+       }
+      ]
+     },
+     {
+      "id": "UNCALLED_FUNC",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STATIC_FUNC_C_CPP_UNUSED"
+       }
+      ]
+     },
+     {
+      "id": "NON_INIT_PTR_CONV",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NON_INIT_PTR_CONV"
+       }
+      ]
+     },
+     {
+      "id": "DEACTIVATED_CODE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEACTIVATED_CODE"
+       }
+      ]
+     },
+     {
+      "id": "USELESS_PREPROC_CONDITION",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_USELESS_PREPROC_CONDITION"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "RESOURCE_MANAGEMENT",
+    "checks": [
+     {
+      "id": "READ_ONLY_RESOURCE_WRITE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_READ_ONLY_RESOURCE_WRITE"
+       }
+      ]
+     },
+     {
+      "id": "CLOSED_RESOURCE_USE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CLOSED_RESOURCE_USE"
+       }
+      ]
+     },
+     {
+      "id": "DOUBLE_RESOURCE_CLOSE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DOUBLE_RESOURCE_CLOSE"
+       }
+      ]
+     },
+     {
+      "id": "DOUBLE_RESOURCE_OPEN",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DOUBLE_RESOURCE_OPEN"
+       }
+      ]
+     },
+     {
+      "id": "RESOURCE_LEAK",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RESOURCE_LEAK"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "PROGRAMMING",
+    "checks": [
+     {
+      "id": "ASSERT",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_ASSERT"
+       }
+      ]
+     },
+     {
+      "id": "BAD_EQUAL_USE",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_EQUAL_USE"
+       }
+      ]
+     },
+     {
+      "id": "BAD_EQUAL_EQUAL_USE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_EQUAL_EQUAL_USE"
+       }
+      ]
+     },
+     {
+      "id": "DECL_MISMATCH",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DECL_MISMATCH"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNKNOWN_PARAMETERS"
+       }
+      ]
+     },
+     {
+      "id": "TYPEDEF_MISMATCH",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TYPEDEF_MISMATCH"
+       }
+      ]
+     },
+     {
+      "id": "BAD_FLOAT_OP",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_FLOAT_OP"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_NULL_CHAR",
+      "impact": "Low",
+      "language": "C",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_NULL_CHAR"
+       }
+      ]
+     },
+     {
+      "id": "QUALIFIER_MISMATCH",
+      "impact": "Low",
+      "language": "C",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_QUALIFIER_MISMATCH"
+       }
+      ]
+     },
+     {
+      "id": "PTR_SIZEOF_MISMATCH",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PTR_SIZEOF_MISMATCH_MALLOC_LIKE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PTR_SIZEOF_MISMATCH_MEMCPY_LIKE"
+       }
+      ]
+     },
+     {
+      "id": "OPERATOR_PRECEDENCE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OPERATOR_PRECEDENCE"
+       }
+      ]
+     },
+     {
+      "id": "STD_FUNC_ARG_MISMATCH",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STD_FUNC_ARG_MISMATCH"
+       }
+      ]
+     },
+     {
+      "id": "INVALID_MEMORY_ASSUMPTION",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INVALID_MEMORY_ASSUMPTION"
+       }
+      ]
+     },
+     {
+      "id": "BAD_PTR_SCALING",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_PTR_DOWNSCALING"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_PTR_UPSCALING"
+       }
+      ]
+     },
+     {
+      "id": "CONSTANT_OBJECT_WRITE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CONSTANT_OBJECT_WRITE"
+       }
+      ]
+     },
+     {
+      "id": "IMPROPER_ARRAY_INIT",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_IMPROPER_ARRAY_INIT"
+       }
+      ]
+     },
+     {
+      "id": "MEMSET_INVALID_SIZE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MEMSET_INVALID_SIZE"
+       }
+      ]
+     },
+     {
+      "id": "INVALID_VA_LIST_ARG",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INVALID_VA_LIST_ARG"
+       }
+      ]
+     },
+     {
+      "id": "NON_POSITIVE_VLA_SIZE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NON_POSITIVE_VLA_SIZE"
+       }
+      ]
+     },
+     {
+      "id": "OVERLAPPING_ASSIGN",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OVERLAPPING_ASSIGN"
+       }
+      ]
+     },
+     {
+      "id": "OVERLAPPING_COPY",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OVERLAPPING_COPY"
+       }
+      ]
+     },
+     {
+      "id": "SIZEOF_MISUSE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIZEOF_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "BAD_FILE_ACCESS_MODE_STATUS",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_FILE_ACCESS_MODE_STATUS"
+       }
+      ]
+     },
+     {
+      "id": "WRITE_INTERNAL_BUFFER_RETURNED_FROM_STD_FUNC",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_WRITE_INTERNAL_BUFFER_RETURNED_FROM_STD_FUNC_OTHER"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_WRITE_INTERNAL_BUFFER_RETURNED_FROM_STD_FUNC_MISRA"
+       }
+      ]
+     },
+     {
+      "id": "MEMSET_INVALID_VALUE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MEMSET_INVALID_VALUE"
+       }
+      ]
+     },
+     {
+      "id": "STRING_FORMAT",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STRING_FORMAT"
+       }
+      ]
+     },
+     {
+      "id": "OTHER_STD_LIB",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OTHER_STD_LIB"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FAT_PTR_STD_LIB"
+       }
+      ]
+     },
+     {
+      "id": "CONTAINER_STD_LIB",
+      "impact": "High",
+      "language": "C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STD_ARRAY_PRECONDITION"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STD_VECTOR_PRECONDITION"
+       }
+      ]
+     },
+     {
+      "id": "AUTOSAR_LIB_NON_COMPLIANCE",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_AUTOSAR_LIB_NON_COMPLIANCE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CODE_ASSUMPTIONS_AUTOSAR"
+       }
+      ]
+     },
+     {
+      "id": "CODE_BEHAVIOR_SPEC_NON_COMPLIANCE",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CODE_BEHAVIOR_SPEC_NON_COMPLIANCE"
+       }
+      ]
+     },
+     {
+      "id": "BAD_INT_PTR_CAST",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_INT_PTR_CAST"
+       }
+      ]
+     },
+     {
+      "id": "UNSAFE_STR_TO_NUMERIC",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNSAFE_STR_TO_NUMERIC"
+       }
+      ]
+     },
+     {
+      "id": "EXIT_ABNORMAL_HANDLER",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXIT_ABNORMAL_HANDLER"
+       }
+      ]
+     },
+     {
+      "id": "MEMCMP_FLOAT",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MEMCMP_FLOAT"
+       }
+      ]
+     },
+     {
+      "id": "MEMCMP_STRINGS",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MEMCMP_STRINGS"
+       }
+      ]
+     },
+     {
+      "id": "MEMCMP_PADDING_DATA",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MEMCMP_PADDING_DATA"
+       }
+      ]
+     },
+     {
+      "id": "NON_REENTRANT_STD_RETURN",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NON_REENTRANT_STD_RETURN"
+       }
+      ]
+     },
+     {
+      "id": "INVALID_ENV_POINTER",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INVALID_ENV_POINTER"
+       }
+      ]
+     },
+     {
+      "id": "ERRNO_MISUSE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_ERRNO_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_ERRNO_RESET",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_ERRNO_RESET"
+       }
+      ]
+     },
+     {
+      "id": "CHARACTER_MISUSE",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CHARACTER_MISUSE_AS_EOF"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CHARACTER_MISUSE_AS_ARRAY_INDEX"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CHARACTER_MISUSE_AS_ALPHANUMERIC_ARG"
+       }
+      ]
+     },
+     {
+      "id": "CHAR_EOF_CONFUSED",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CHAR_EOF_CONFUSED"
+       }
+      ]
+     },
+     {
+      "id": "IO_INTERLEAVING",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_IO_INTERLEAVING"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CPP_IO_INTERLEAVING"
+       }
+      ]
+     },
+     {
+      "id": "SIG_HANDLER_COMP_EXCP_RETURN",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIG_HANDLER_COMP_EXCP_RETURN"
+       }
+      ]
+     },
+     {
+      "id": "SIG_HANDLER_CALLING_SIGNAL",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIG_HANDLER_CALLING_SIGNAL"
+       }
+      ]
+     },
+     {
+      "id": "SIG_HANDLER_ASYNC_UNSAFE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIG_HANDLER_ASYNC_UNSAFE"
+       }
+      ]
+     },
+     {
+      "id": "SIG_HANDLER_ASYNC_UNSAFE_STRICT",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIG_HANDLER_ASYNC_UNSAFE_STRICT"
+       }
+      ]
+     },
+     {
+      "id": "UNPROTOTYPED_FUNC_CALL",
+      "impact": "Medium",
+      "language": "C",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNPROTOTYPED_FUNC_CALL"
+       }
+      ]
+     },
+     {
+      "id": "FILE_OBJECT_MISUSE",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FILE_OBJECT_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "FLEXIBLE_ARRAY_MEMBER_STRUCT_MISUSE",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FLEXIBLE_ARRAY_MEMBER_STRUCT_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "SIG_HANDLER_SHARED_OBJECT",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIG_HANDLER_SHARED_OBJECT"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_BYTESWAP",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_BYTESWAP"
+       }
+      ]
+     },
+     {
+      "id": "INVALID_FILE_POS",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INVALID_FILE_POS"
+       }
+      ]
+     },
+     {
+      "id": "INDETERMINATE_STRING",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INDETERMINATE_STRING"
+       }
+      ]
+     },
+     {
+      "id": "MACRO_USED_AS_OBJECT",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MACRO_USED_AS_OBJECT"
+       }
+      ]
+     },
+     {
+      "id": "UNNAMED_NAMESPACE_IN_HEADER",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNNAMED_NAMESPACE_IN_HEADER"
+       }
+      ]
+     },
+     {
+      "id": "SIDE_EFFECT_IGNORED",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIDE_EFFECT_IGNORED"
+       }
+      ]
+     },
+     {
+      "id": "PRE_UCNAME_JOIN_TOKENS",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PRE_UCNAME_JOIN_TOKENS"
+       }
+      ]
+     },
+     {
+      "id": "PRE_DIRECTIVE_MACRO_ARG",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PRE_DIRECTIVE_MACRO_ARG"
+       }
+      ]
+     },
+     {
+      "id": "INLINE_CONSTRAINT_NOT_RESPECTED",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INLINE_CONSTRAINT_NOT_RESPECTED"
+       }
+      ]
+     },
+     {
+      "id": "VA_ARG_INCORRECT_TYPE",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_VA_ARG_INCORRECT_TYPE"
+       }
+      ]
+     },
+     {
+      "id": "TOO_MANY_VA_ARG_CALLS",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TOO_MANY_VA_ARG_CALLS"
+       }
+      ]
+     },
+     {
+      "id": "STREAM_WITH_SIDE_EFFECT",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STREAM_WITH_SIDE_EFFECT"
+       }
+      ]
+     },
+     {
+      "id": "TEMP_OBJECT_ACCESS",
+      "impact": "Low",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TEMP_OBJECT_ACCESS"
+       }
+      ]
+     },
+     {
+      "id": "SIG_HANDLER_ERRNO_MISUSE",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIG_HANDLER_ERRNO_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "NARROW_WIDE_STR_MISUSE",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NARROW_WIDE_STR_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "SIDE_EFFECT_IN_UNSAFE_MACRO_ARG",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIDE_EFFECT_IN_UNSAFE_MACRO_ARG"
+       }
+      ]
+     },
+     {
+      "id": "OFFSETOF_MISUSE",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OFFSETOF_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "VA_START_MISUSE",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_VA_START_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "VA_START_INCORRECT_TYPE",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_VA_START_INCORRECT_TYPE"
+       }
+      ]
+     },
+     {
+      "id": "MOVE_CONST_OBJECT",
+      "impact": "High",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MOVE_CONST_OBJECT"
+       }
+      ]
+     },
+     {
+      "id": "INCORRECT_VALUE_FORWARDING",
+      "impact": "High",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INCORRECT_VALUE_FORWARDING"
+       }
+      ]
+     },
+     {
+      "id": "STD_STRING_C_STR_COMPARED_TO_POINTER",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STD_STRING_C_STR_COMPARED_TO_POINTER"
+       }
+      ]
+     },
+     {
+      "id": "STD_REMOVE_WITHOUT_ERASE",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STD_REMOVE_WITHOUT_ERASE"
+       }
+      ]
+     },
+     {
+      "id": "INVALID_ITERATOR_USAGE",
+      "impact": "High",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INVALID_ITERATOR_USAGE"
+       }
+      ]
+     },
+     {
+      "id": "DANGLING_STRING_VIEW",
+      "impact": "High",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DANGLING_STRING_VIEW"
+       }
+      ]
+     },
+     {
+      "id": "POINTER_TO_TEMPORARY_OBJECT",
+      "impact": "High",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DESTROYED_BACKING_OBJECT"
+       }
+      ]
+     },
+     {
+      "id": "COPY_PASTE_ERROR",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_COPY_PASTE_ERROR"
+       }
+      ]
+     },
+     {
+      "id": "VAR_READ_AFTER_MOVE",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MOVED_FROM_OBJ_ACCESS"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "LIBRARY_USAGE",
+    "checks": [
+     {
+      "id": "PSTUNIT_MISUSE_SETUP_TEARDOWN",
+      "feature_off": "true",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_TEST_SETUP_IN_SUITE_CONFIG"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_TEST_TEARDOWN_IN_SUITE_CONFIG"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_SUITE_SETUP_IN_TEST_CONFIG"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_SUITE_TEST_SETUP_IN_TEST_CONFIG"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_SUITE_TEARDOWN_IN_TEST_CONFIG"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_SUITE_TEST_TEARDOWN_IN_TEST_CONFIG"
+       }
+      ]
+     },
+     {
+      "id": "PSTUNIT_MISUSE_FIXTURES",
+      "feature_off": "true",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_SUITE_TEST_FIXTURE_ACCESS_IN_SUITE_SCOPE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_TEST_FIXTURE_ACCESS_IN_SUITE_SCOPE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_TEST_FIXTURE_ACCESS_IN_SUITE_TEST_SCOPE"
+       }
+      ]
+     },
+     {
+      "id": "PSTUNIT_MISUSE_MOCKING",
+      "feature_off": "true",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_MOCK_ACCESS_OUTSIDE_TEST_BODY"
+       }
+      ]
+     },
+     {
+      "id": "PSTUNIT_MISUSE_REGISTRATION",
+      "feature_off": "true",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_SUITE_NOT_DECLARED_NOR_DEFINED"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_SUITE_FORWARD_DECLARED_BUT_NOT_DEFINED"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_TEST_DECLARED_BUT_NO_BODY"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_NO_TEST_IN_SUITE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_TEST_NOT_REGISTERED"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_TEST_REGISTERED_NOT_DEFINED_NOR_DECLARED"
+       }
+      ]
+     },
+     {
+      "id": "PSTUNIT_UNSUPPORTED_SYNTAX",
+      "feature_off": "true",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_HIGH_ORDER_CALL_IN_SUITE_CONFIG"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PSTUNIT_HIGH_ORDER_CALL_IN_TEST_CONFIG"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "OBJECT_ORIENTED",
+    "checks": [
+     {
+      "id": "OBJECT_SLICING",
+      "impact": "High",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OBJECT_SLICING"
+       }
+      ]
+     },
+     {
+      "id": "PARTIAL_OVERRIDE",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PARTIAL_OVERRIDE"
+       }
+      ]
+     },
+     {
+      "id": "VIRTUAL_FUNC_HIDING",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_VIRTUAL_FUNC_HIDING"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_COPY_CTOR_CALL",
+      "impact": "High",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_COPY_CTOR_CALL"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_BASE_ASSIGN_OP_CALL",
+      "impact": "High",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_BASE_ASSIGN_OP_CALL"
+       }
+      ]
+     },
+     {
+      "id": "NON_INIT_MEMBER",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NON_INIT_MEMBER"
+       }
+      ]
+     },
+     {
+      "id": "DTOR_NOT_VIRTUAL",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DTOR_NOT_VIRTUAL"
+       }
+      ]
+     },
+     {
+      "id": "RETURN_NOT_REF_TO_THIS",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RETURN_NOT_REF_TO_THIS"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_EXPLICIT_KEYWORD",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_EXPLICIT_KEYWORD_CTOR"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_EXPLICIT_KEYWORD_CONV_OPERATOR"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_SELF_ASSIGN_TEST",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_SELF_ASSIGN_TEST"
+       }
+      ]
+     },
+     {
+      "id": "BREAKING_DATA_ENCAPSULATION",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BREAKING_DATA_ENCAPSULATION"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_VIRTUAL_INHERITANCE",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_VIRTUAL_INHERITANCE"
+       }
+      ]
+     },
+     {
+      "id": "COPY_MODIFYING_SOURCE",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_COPY_MODIFYING_SOURCE"
+       }
+      ]
+     },
+     {
+      "id": "INCOMPLETE_CLASS_PTR",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INCOMPLETE_CLASS_PTR"
+       }
+      ]
+     },
+     {
+      "id": "LAMBDA_TYPE_MISUSE",
+      "impact": "Low",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_LAMBDA_MISUSE_IN_TYPEID"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_OVERLOAD_NEW_FOR_ALIGNED_OBJ",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_OVERLOAD_NEW_FOR_ALIGNED_OBJ"
+       }
+      ]
+     },
+     {
+      "id": "MEMOP_ON_NONTRIVIAL_OBJ",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MEMOP_ON_NONTRIVIAL_OBJ"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CPP_EXCEPTIONS",
+    "checks": [
+     {
+      "id": "EXCP_CAUGHT_BY_VALUE",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TRIVIAL_EXCP_CAUGHT_BY_VALUE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NONTRIVIAL_EXCP_CAUGHT_BY_VALUE"
+       }
+      ]
+     },
+     {
+      "id": "EXCP_HANDLER_HIDDEN",
+      "impact": "Medium",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXCP_HANDLER_HIDDEN"
+       }
+      ]
+     },
+     {
+      "id": "THROW_ARGUMENT_EXPRESSION_THROWS",
+      "impact": "High",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_THROW_THROWS"
+       }
+      ]
+     },
+     {
+      "id": "NOEXCEPT_FUNCTION_THROWS",
+      "impact": "High",
+      "language": "C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NOEXCEPT_UNSATISFIED"
+       }
+      ]
+     },
+     {
+      "id": "UNCAUGHT_EXCEPTION",
+      "impact": "High",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNCAUGHT_EXCEPTION"
+       }
+      ]
+     },
+     {
+      "id": "THROW_EXPRESSION_CALLS_NEW",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_THROW_EXPRESSION_CALLS_NEW"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CONCURRENCY",
+    "checks": [
+     {
+      "id": "RACE_COND",
+      "impact": "High",
+      "deprecated": "true",
+      "language": "C",
+      "implemented": "true",
+      "mappings": []
+     },
+     {
+      "id": "DATA_RACE",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DATA_RACE"
+       }
+      ]
+     },
+     {
+      "id": "DATA_RACE_ALL",
+      "deprecated": "true",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": []
+     },
+     {
+      "id": "DATA_RACE_STD_LIB",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DATA_RACE_STD_LIB"
+       }
+      ]
+     },
+     {
+      "id": "DATA_RACE_BIT_FIELDS",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DATA_RACE_BIT_FIELDS"
+       }
+      ]
+     },
+     {
+      "id": "DEADLOCK",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEADLOCK"
+       }
+      ]
+     },
+     {
+      "id": "BAD_LOCK",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_LOCK"
+       }
+      ]
+     },
+     {
+      "id": "BAD_UNLOCK",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_UNLOCK"
+       }
+      ]
+     },
+     {
+      "id": "DOUBLE_LOCK",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DOUBLE_LOCK"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TRY_LOCK_AFTER_LOCK"
+       }
+      ]
+     },
+     {
+      "id": "DOUBLE_UNLOCK",
+      "impact": "High",
+      "language": "C C++",
+      "default_selection": "Hand-Code Code-Gen",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DOUBLE_UNLOCK"
+       }
+      ]
+     },
+     {
+      "id": "DESTROY_LOCKED",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DESTROY_LOCKED"
+       }
+      ]
+     },
+     {
+      "id": "BLOCKING_WHILE_LOCKED",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BLOCKING_WHILE_LOCKED"
+       }
+      ]
+     },
+     {
+      "id": "SIGNAL_USE_IN_MULTITHREADED_PROGRAM",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIGNAL_USE_IN_MULTITHREADED_PROGRAM"
+       }
+      ]
+     },
+     {
+      "id": "THREAD_KILLED_WITH_SIGNAL",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_THREAD_KILLED_WITH_SIGNAL"
+       }
+      ]
+     },
+     {
+      "id": "ATOMIC_VAR_ACCESS_TWICE",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_ATOMIC_VAR_ACCESS_TWICE"
+       }
+      ]
+     },
+     {
+      "id": "ATOMIC_VAR_SEQUENCE_NOT_ATOMIC",
+      "impact": "Medium",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_ATOMIC_VAR_SEQUENCE_NOT_ATOMIC"
+       }
+      ]
+     },
+     {
+      "id": "SPURIOUS_WAKEUP_NOT_WRAPPED_IN_LOOP",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SPURIOUS_WAKEUP_NOT_WRAPPED_IN_LOOP"
+       }
+      ]
+     },
+     {
+      "id": "SPURIOUS_FAILURE_NOT_WRAPPED_IN_LOOP",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SPURIOUS_FAILURE_NOT_WRAPPED_IN_LOOP"
+       }
+      ]
+     },
+     {
+      "id": "THREAD_MEM_LEAK",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_THREAD_MEM_LEAK"
+       }
+      ]
+     },
+     {
+      "id": "DOUBLE_JOIN_OR_DETACH",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DOUBLE_JOIN_OR_DETACH"
+       }
+      ]
+     },
+     {
+      "id": "UNDEFINED_THREAD_ID",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNDEFINED_THREAD_ID"
+       }
+      ]
+     },
+     {
+      "id": "BAD_THREAD_ATTRIBUTE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_THREAD_ATTRIBUTE"
+       }
+      ]
+     },
+     {
+      "id": "SIGNALED_COND_VAR_NOT_UNIQUE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIGNALED_COND_VAR_NOT_UNIQUE"
+       }
+      ]
+     },
+     {
+      "id": "ASYNCHRONOUSLY_CANCELLABLE_THREAD",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_ASYNCHRONOUSLY_CANCELLABLE_THREAD"
+       }
+      ]
+     },
+     {
+      "id": "MULTI_MUTEX_WITH_ONE_COND_VAR",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MULTI_MUTEX_WITH_ONE_COND_VAR"
+       }
+      ]
+     },
+     {
+      "id": "LOCAL_ADDR_ESCAPE_THREAD",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_LOCAL_ADDR_ESCAPE_STD_THREAD"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_LOCAL_ADDR_ESCAPE_POSIX_THREAD"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "SECURITY",
+    "checks": [
+     {
+      "id": "PATH_TRAVERSAL",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PATH_TRAVERSAL"
+       }
+      ]
+     },
+     {
+      "id": "DANGEROUS_STD_FUNC",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DANGEROUS_STD_FUNC"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DANGEROUS_CPP_STD_CIN"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INSUFFICIENT_STRING_SIZE_ALLOCATION"
+       }
+      ]
+     },
+     {
+      "id": "CHROOT_MISUSE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CHROOT_MISUSE"
+       }
+      ]
+     },
+     {
+      "id": "BAD_UMASK",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_UMASK"
+       }
+      ]
+     },
+     {
+      "id": "DANGEROUS_PERMISSIONS",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DANGEROUS_PERMISSIONS"
+       }
+      ]
+     },
+     {
+      "id": "RAND_SEED_CONSTANT",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RAND_SEED_CONSTANT"
+       }
+      ]
+     },
+     {
+      "id": "RAND_SEED_PREDICTABLE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RAND_SEED_PREDICTABLE"
+       }
+      ]
+     },
+     {
+      "id": "VULNERABLE_PRNG",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_VULNERABLE_PRNG"
+       }
+      ]
+     },
+     {
+      "id": "FUNC_PTR_ABSOLUTE_ADDR",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FUNC_PTR_ABSOLUTE_ADDR"
+       }
+      ]
+     },
+     {
+      "id": "TOCTOU",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TOCTOU"
+       }
+      ]
+     },
+     {
+      "id": "RELATIVE_PATH_LIB",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RELATIVE_PATH_LIB"
+       }
+      ]
+     },
+     {
+      "id": "RELATIVE_PATH_CMD",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RELATIVE_PATH_CMD"
+       }
+      ]
+     },
+     {
+      "id": "NON_SECURE_TEMP_FILE",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_NON_SECURE_TEMP_FILE"
+       }
+      ]
+     },
+     {
+      "id": "SENSITIVE_STACK_NOT_CLEARED",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SENSITIVE_STACK_NOT_CLEARED"
+       }
+      ]
+     },
+     {
+      "id": "SENSITIVE_HEAP_NOT_CLEARED",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SENSITIVE_HEAP_NOT_CLEARED"
+       }
+      ]
+     },
+     {
+      "id": "SENSITIVE_DATA_PRINT",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SENSITIVE_DATA_PRINT"
+       }
+      ]
+     },
+     {
+      "id": "OBSOLETE_STD_FUNC",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_OBSOLETE_STD_FUNC"
+       }
+      ]
+     },
+     {
+      "id": "BAD_NETWORK_CONNECT_ORDER",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_NETWORK_CONNECT_ORDER"
+       }
+      ]
+     },
+     {
+      "id": "DATA_LENGTH_MISMATCH",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DATA_LENGTH_MISMATCH"
+       }
+      ]
+     },
+     {
+      "id": "UNSAFE_STD_FUNC",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNSAFE_STD_FUNC"
+       }
+      ]
+     },
+     {
+      "id": "UNSAFE_STD_CRYPT",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNSAFE_STD_CRYPT"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_SWITCH_CASE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_SWITCH_CASE"
+       }
+      ]
+     },
+     {
+      "id": "BAD_PRIVILEGE_DROP_ORDER",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BAD_PRIVILEGE_DROP_ORDER"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_PRIVILEGE_DROP_CHECK",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_PRIVILEGE_DROP_CHECK"
+       }
+      ]
+     },
+     {
+      "id": "RETURN_NOT_CHECKED",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RETURN_NOT_CHECKED_STD"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RETURN_NOT_CHECKED_POSIX"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RETURN_NOT_CHECKED_OTHER"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_SSL_RETURN_NOT_CHECKED"
+       }
+      ]
+     },
+     {
+      "id": "READLINK_MISUSE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_READLINK_MISUSE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_READLINK_MISUSE_PQL"
+       }
+      ]
+     },
+     {
+      "id": "ERRNO_NOT_CHECKED",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_ERRNO_NOT_CHECKED"
+       }
+      ]
+     },
+     {
+      "id": "FILE_EXPOSURE_TO_CHILD",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FILE_EXPOSURE_TO_CHILD"
+       }
+      ]
+     },
+     {
+      "id": "UNSAFE_SYSTEM_CALL",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNSAFE_SYSTEM_CALL"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNSAFE_POPEN_CALL"
+       }
+      ]
+     },
+     {
+      "id": "PADDING_INFO_LEAK",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PADDING_INFO_LEAK"
+       }
+      ]
+     },
+     {
+      "id": "INAPPROPRIATE_IO_ON_DEVICE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INAPPROPRIATE_IO_ON_DEVICE"
+       }
+      ]
+     },
+     {
+      "id": "UNCERTAIN_MEMORY_CLEANING",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNCERTAIN_MEMORY_CLEANING"
+       }
+      ]
+     },
+     {
+      "id": "HARD_CODED_SENSITIVE_DATA",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_HARD_CODED_USER"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_HARD_CODED_HOST"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_HARD_CODED_DATABASE"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_HARD_CODED_PASSWD"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_HARD_CODED_SALT"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_HARD_CODED_SENSITIVE_INPUT"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_CONSTANT_KEY"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_CONSTANT_IV"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RAND_SEED_CONSTANT"
+       }
+      ]
+     },
+     {
+      "id": "CRITICAL_DATA_MEMBER_DECLARED_PUBLIC",
+      "impact": "High",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRITICAL_DATA_MEMBER_DECLARED_PUBLIC"
+       }
+      ]
+     },
+     {
+      "id": "SQL_INJECTION",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SQL_INJECTION"
+       }
+      ]
+     },
+     {
+      "id": "LDAP_INJECTION",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_LDAP_INJECTION"
+       }
+      ]
+     },
+     {
+      "id": "RESOURCE_INJECTION",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_RESOURCE_INJECTION"
+       }
+      ]
+     },
+     {
+      "id": "PLAIN_TEXT_PASSWORD_IN_FILESYSTEM",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PLAIN_TEXT_PASSWORD_IN_FILESYSTEM"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CRYPTOGRAPHY",
+    "checks": [
+     {
+      "id": "CRYPTO_CIPHER_BAD_FUNCTION",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_BAD_FUNCTION"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_NO_ALGORITHM",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_NO_ALGORITHM"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_NO_KEY",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_NO_KEY"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_NO_IV",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_NO_IV"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_NO_DATA",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_NO_DATA"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_NO_FINAL",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_NO_FINAL"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_WEAK_CIPHER",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_WEAK_CIPHER"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_WEAK_MODE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_WEAK_MODE"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_CONSTANT_KEY",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_CONSTANT_KEY"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_CONSTANT_IV",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_CONSTANT_IV"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_PREDICTABLE_KEY",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_PREDICTABLE_KEY"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_CIPHER_PREDICTABLE_IV",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_CIPHER_PREDICTABLE_IV"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_PKEY_NO_PUBLIC_KEY",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_PKEY_NO_PUBLIC_KEY"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_PKEY_NO_PRIVATE_KEY",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_PKEY_NO_PRIVATE_KEY"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_PKEY_NO_PEER",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_PKEY_NO_PEER"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_PKEY_NO_PARAMS",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_PKEY_NO_PARAMS"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_PKEY_NO_DATA",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_PKEY_NO_DATA"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_PKEY_WEAK_PARAMS",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_PKEY_WEAK_PARAMS"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_RSA_LOW_EXPONENT",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_RSA_LOW_EXPONENT"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_RSA_WEAK_PADDING",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_RSA_WEAK_PADDING"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_RSA_BAD_PADDING",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_RSA_BAD_PADDING"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_RSA_NO_BLINDING",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_RSA_NO_BLINDING"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_PKEY_INCORRECT_KEY",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_PKEY_INCORRECT_KEY"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_PKEY_INCORRECT_INIT",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_PKEY_INCORRECT_INIT"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_RSA_NO_PADDING",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_RSA_NO_PADDING"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_MD_WEAK_HASH",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_MD_WEAK_HASH"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_MD_BAD_FUNCTION",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_MD_BAD_FUNCTION"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_MD_NO_SALT",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_MD_NO_SALT"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_SSL_WEAK_PROTOCOL",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_SSL_WEAK_PROTOCOL"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_SSL_NO_CERTIFICATE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_SSL_NO_CERTIFICATE"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_SSL_NO_CA",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_SSL_NO_CA"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_MD_NO_ALGORITHM",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_MD_NO_ALGORITHM"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_MD_NO_DATA",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_MD_NO_DATA"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_MD_NO_FINAL",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_MD_NO_FINAL"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_SSL_NO_ROLE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_SSL_NO_ROLE"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_SSL_BAD_ROLE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_SSL_BAD_ROLE"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_SSL_NO_PRIVATE_KEY",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_SSL_NO_PRIVATE_KEY"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_SSL_CERT_NOT_CHECKED",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_SSL_CERT_NOT_CHECKED"
+       }
+      ]
+     },
+     {
+      "id": "CRYPTO_SSL_HOSTNAME_NOT_CHECKED",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CRYPTO_SSL_HOSTNAME_NOT_CHECKED"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "TAINTED_DATA",
+    "checks": [
+     {
+      "id": "TAINTED_HOSTID",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_HOSTID"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_ENV_VARIABLE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_ENV_VARIABLE"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_STRING_FORMAT",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_STRING_FORMAT"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_SIGN_CHANGE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_SIGN_CHANGE"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_LOOP_BOUNDARY",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_LOOP_BOUNDARY"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_MEMORY_ALLOC_SIZE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_MEMORY_ALLOC_SIZE"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_PATH_LIB",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_PATH_LIB"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_PATH_CMD",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_PATH_CMD"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_EXTERNAL_CMD",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_EXTERNAL_CMD"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_VLA_SIZE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_VLA_SIZE"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_INT_MOD",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_INT_MOD"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_INT_DIVISION",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_INT_DIVISION"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_ARRAY_INDEX",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_ARRAY_INDEX"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_PTR_OFFSET",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_PTR_OFFSET"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_PTR",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_PTR"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_STRING",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_TAINTED_STRING"
+       }
+      ]
+     },
+     {
+      "id": "TAINTED_SOURCE_USE_CUSTOM",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_USER_DEFINED_TAINTED"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "GOOD_PRACTICE",
+    "checks": [
+     {
+      "id": "UNUSED_PARAMETER",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNUSED_NAMED_PARAMETER_NO_VIRTUAL"
+       }
+      ]
+     },
+     {
+      "id": "PASS_BY_VALUE",
+      "deprecated": "true",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": []
+     },
+     {
+      "id": "HARD_CODED_BUFFER_SIZE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_HARD_CODED_BUFFER_SIZE"
+       }
+      ]
+     },
+     {
+      "id": "HARD_CODED_LOOP_BOUNDARY",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_HARD_CODED_LOOP_BOUNDARY"
+       }
+      ]
+     },
+     {
+      "id": "HARD_CODED_MEM_SIZE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_HARD_CODED_MEM_SIZE"
+       }
+      ]
+     },
+     {
+      "id": "SETJMP_LONGJMP_USE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SETJMP_LONGJMP_USE"
+       }
+      ]
+     },
+     {
+      "id": "MORE_THAN_ONE_STATEMENT",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MORE_THAN_ONE_STATEMENT"
+       }
+      ]
+     },
+     {
+      "id": "BITWISE_ARITH_MIX",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BITWISE_ARITH_MIX"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_FREED_PTR_RESET",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_FREED_PTR_RESET"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_SWITCH_BREAK",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_SWITCH_BREAK"
+       }
+      ]
+     },
+     {
+      "id": "DELETE_OF_VOID_PTR",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DELETE_OF_VOID_PTR"
+       }
+      ]
+     },
+     {
+      "id": "FLEXIBLE_ARRAY_MEMBER_INCORRECT_SIZE",
+      "impact": "Low",
+      "language": "C",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FLEXIBLE_ARRAY_MEMBER_INCORRECT_SIZE"
+       }
+      ]
+     },
+     {
+      "id": "MOST_VEXING_PARSE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MOST_VEXING_PARSE_FUNCTION"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MOST_VEXING_PARSE_VARIABLE"
+       }
+      ]
+     },
+     {
+      "id": "CV_QUALIFIED_REFERENCE_TYPE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CV_QUALIFIED_REFERENCE_TYPE"
+       }
+      ]
+     },
+     {
+      "id": "WRITE_REFERENCE_TO_CONST_TYPE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_WRITE_REFERENCE_TO_CONST_TYPE"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_OVERLOAD_NEW_DELETE_PAIR",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_OVERLOAD_NEW_DELETE_PAIR"
+       }
+      ]
+     },
+     {
+      "id": "MULTI_STMT_MACRO",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MULTI_STMT_MACRO"
+       }
+      ]
+     },
+     {
+      "id": "SEMICOLON_TERMINATED_MACRO",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SEMICOLON_TERMINATED_MACRO"
+       }
+      ]
+     },
+     {
+      "id": "SEMICOLON_CTRL_STMT_SAME_LINE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SEMICOLON_CTRL_STMT_SAME_LINE"
+       }
+      ]
+     },
+     {
+      "id": "INCORRECT_INDENTATION",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INCORRECT_INDENTATION"
+       }
+      ]
+     },
+     {
+      "id": "SIZEOF_USELESS_OP",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SIZEOF_USELESS_OP"
+       }
+      ]
+     },
+     {
+      "id": "INAPPROPRIATE_TYPE_IN_SWITCH",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BITFIELD_OR_NON_INT_IN_SWITCH"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_BOOL_IN_SWITCH"
+       }
+      ]
+     },
+     {
+      "id": "FORBIDDEN_FUNC",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FORBIDDEN_FUNC"
+       }
+      ]
+     },
+     {
+      "id": "FORBIDDEN_KEYWORD",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FORBIDDEN_KEYWORD"
+       }
+      ]
+     },
+     {
+      "id": "FORBIDDEN_MACRO",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FORBIDDEN_MACRO"
+       }
+      ]
+     },
+     {
+      "id": "UNMODIFIED_VAR_NOT_CONST",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNMODIFIED_LOCAL_VAR_NOT_CONST"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNMODIFIED_PARAM_NOT_CONST"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_LOCAL_VAR_NOT_CONST_MODIFIED_AS_DECL"
+       }
+      ]
+     },
+     {
+      "id": "FILE_DOES_NOT_COMPILE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FILE_DOES_NOT_COMPILE"
+       }
+      ]
+     },
+     {
+      "id": "CATCH_FOR_GENERIC_EXCEPTION",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CATCH_FOR_GENERIC_EXCEPTION"
+       }
+      ]
+     },
+     {
+      "id": "THROW_FOR_GENERIC_EXCEPTION",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_THROW_FOR_GENERIC_EXCEPTION"
+       }
+      ]
+     },
+     {
+      "id": "METHOD_NOT_CONST",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_METHOD_NOT_CONST"
+       }
+      ]
+     },
+     {
+      "id": "PUBLIC_STATIC_FIELD_NOT_CONST",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_PUBLIC_STATIC_FIELD_NOT_CONST"
+       }
+      ]
+     },
+     {
+      "id": "INVALID_NOTATION_ON_E_CONSTANT",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INVALID_NOTATION_ON_E_CONSTANT"
+       }
+      ]
+     },
+     {
+      "id": "USELESS_INCLUDE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_USELESS_INCLUDE"
+       }
+      ]
+     },
+     {
+      "id": "LOCAL_REF_TO_UNNAMED_TEMPORARY",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_LOCAL_REF_TO_UNNAMED_TEMPORARY"
+       }
+      ]
+     },
+     {
+      "id": "DUPLICATED_CODE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DUPLICATED_CODE"
+       }
+      ]
+     },
+     {
+      "id": "ALMOST_DUPLICATED_CODE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_ALMOST_DUPLICATED_CODE"
+       }
+      ]
+     },
+     {
+      "id": "UNUSED_VARIABLE",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNUSED_VARIABLE"
+       }
+      ]
+     },
+     {
+      "id": "USELESS_CAPTURE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_USELESS_CAPTURE"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_MAKE_UNIQUE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_MAKE_UNIQUE"
+       }
+      ]
+     },
+     {
+      "id": "RESOURCE_ACCESS_MODE_MISMATCH",
+      "impact": "High",
+      "language": "C C++",
+      "feature_off": "true",
+      "default_selection": "Hand-Code",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "I2C_SMBUS_LIB_NON_COMPLIANCE",
+      "impact": "High",
+      "language": "C C++",
+      "feature_off": "true",
+      "implemented": "false",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_I2C_SMBUS_LIB_NON_COMPLIANCE"
+       }
+      ]
+     },
+     {
+      "id": "DTOR_MAY_THROW",
+      "impact": "Medium",
+      "language": "C++",
+      "feature_off": "true",
+      "default_selection": "Hand-Code",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "RETHROW_OUT_OF_CATCH",
+      "impact": "Medium",
+      "language": "C++",
+      "feature_off": "true",
+      "default_selection": "Hand-Code",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "EXCP_SPEC_VIOLATION",
+      "impact": "Medium",
+      "language": "C++",
+      "feature_off": "true",
+      "default_selection": "Hand-Code",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "MISSING_EXCP_HANDLER_IN_MAIN",
+      "impact": "Low",
+      "language": "C++",
+      "feature_off": "true",
+      "default_selection": "Hand-Code",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "STRLIB_BUFFER_OVERFLOW_USING_SOURCE_SIZE",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "PATH_EXCESSIVE_LENGTH",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "IGNORED_RETURN_VALUE",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "SINGLE_SIGNAL_HANDLER",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "SENSITIVE_DATA_EXPORT_WITH_ENV_VAR",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_NO_CLEANUP",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_NO_FREE",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_NO_INIT",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_DEPRECATED",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_BAD_INIT",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_BAD_FREE",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_BAD_OPTION",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_CIPHER_IV_REUSE_ON_KEY_CHANGE",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_CIPHER_NO_SALT_IN_PASSWD_HASH",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_CIPHER_NO_PADDING",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_SSL_WEAK_AUTHENTICATION",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_SSL_WEAK_CIPHER_SUITE",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_SSL_WEAK_RENEGOCIATION",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_SSL_NO_SOCKET",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CRYPTO_SSL_NO_CERT_CHECK",
+      "impact": "Medium",
+      "feature_off": "true",
+      "language": "C C++",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "COPY_PASTE",
+      "impact": "High",
+      "feature_off": "true",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "false",
+      "mappings": []
+     },
+     {
+      "id": "CLONE",
+      "impact": "Low",
+      "feature_off": "true",
+      "language": "C C++",
+      "default_selection": "Hand-Code",
+      "implemented": "false",
+      "mappings": []
+     }
+    ]
+   },
+   {
+    "name": "PERFORMANCE",
+    "checks": [
+     {
+      "id": "STD_ENDL_USE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STD_ENDL_USE"
+       }
+      ]
+     },
+     {
+      "id": "EMPTY_DESTRUCTOR_DEFINED",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EMPTY_DESTRUCTOR_DEFINED"
+       }
+      ]
+     },
+     {
+      "id": "CONST_RETURN_VALUE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CONST_RETURN_VALUE"
+       }
+      ]
+     },
+     {
+      "id": "CONST_PARAMETER_VALUE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CONST_PARAMETER_VALUE"
+       }
+      ]
+     },
+     {
+      "id": "INEFFICIENT_BASIC_STRING_LENGTH",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INEFFICIENT_BASIC_STRING_LENGTH"
+       }
+      ]
+     },
+     {
+      "id": "MOVE_OPERATION_MAY_THROW",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MOVE_OPERATION_MAY_THROW"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_PASS_BY_VALUE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_PASS_BY_VALUE"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_RETURN_BY_VALUE",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_RETURN_BY_VALUE"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_RANGE_BASED_FOR_LOOP_ITERATION",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_RANGE_BASED_FOR_LOOP_ITERATION"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_STD_MOVE_CONST_OBJECT",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_STD_MOVE_CONST_OBJECT"
+       }
+      ]
+     },
+     {
+      "id": "STD_MOVE_UNMOVABLE_TYPE",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_STD_MOVE_UNMOVABLE_TYPE"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_CONSTEXPR",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_CONSTEXPR"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FUNCTION_COULD_BE_CONSTEXPR"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_CONSTANT_STD_STRING",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_CONSTANT_STD_STRING"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_C_STR_STD_STRING_OPERATION",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_C_STR_STD_STRING_OPERATION"
+       }
+      ]
+     },
+     {
+      "id": "UNNECESSARY_EMPTY_STRING_LITERAL",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNNECESSARY_EMPTY_STRING_LITERAL"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_USE_OF_STD_STRING_METHODS",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_USE_OF_STD_STRING_METHODS"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_STD_STRING_APPEND",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_STD_STRING_APPEND"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_STD_STRING_RESIZE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_STD_STRING_RESIZE"
+       }
+      ]
+     },
+     {
+      "id": "CONST_RVALUE_REFERENCE_PARAMETER",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CONST_RVALUE_REFERENCE_PARAMETER"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_LOGICAL_OPERATION",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_LOGICAL_OPERATION"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_LOCAL_VARIABLE",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_LOCAL_VARIABLE"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_CONTAINER_COUNT",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_CONTAINER_COUNT"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_CONTAINER_INSERTION",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_CONTAINER_INSERTION"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_CONTAINER_EMPTINESS_CHECK",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_CONTAINER_EMPTINESS_CHECK"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_MAP_INSERT_OR_ASSIGN",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_MAP_INSERT_OR_ASSIGN"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_USE_OF_STD_ALGORITHM",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_USE_OF_STD_ALGORITHM"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_USE_OF_C_STRING_API",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_USE_OF_C_STRING_API"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_MAKE_SHARED",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_MAKE_SHARED"
+       }
+      ]
+     },
+     {
+      "id": "UNNECESSARY_STRUCT_PADDING",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNNECESSARY_STRUCT_PADDING"
+       }
+      ]
+     },
+     {
+      "id": "INEFFICIENT_SPRINTF",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_INEFFICIENT_SPRINTF"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_POST_INCREMENT",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_POST_INCREMENT"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_DYNAMIC_CAST",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_DYNAMIC_CAST"
+       }
+      ]
+     },
+     {
+      "id": "MOVE_OPERATION_USES_COPY",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MOVE_OPERATION_USES_COPY"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNMOVED_CONSUME_PARAMETER"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_RETURN_CONST_OBJECT",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_RETURN_CONST_OBJECT"
+       }
+      ]
+     },
+     {
+      "id": "PREFER_RANGE_BASED_FOR_LOOPS",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_FOR_STMT_INSTEAD_OF_RANGE_FOR_STMT"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_ALLOC_IN_LOOP",
+      "impact": "Medium",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_ALLOC_IN_LOOP"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_RETURN_STD_MOVE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_RETURN_STD_MOVE"
+       }
+      ]
+     },
+     {
+      "id": "MISSING_CONTAINER_RESERVE",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_MISSING_CONTAINER_RESERVE"
+       }
+      ]
+     },
+     {
+      "id": "UNNECESSARY_CONSTRUCTION_BEFORE_ASSIGNMENT",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_UNNECESSARY_CONSTRUCTION_BEFORE_ASSIGNMENT"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_ANY_CAST",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_ANY_CAST"
+       }
+      ]
+     },
+     {
+      "id": "UNNECESSARY_IMPL_OF_SPECIAL_MEMBER_FUNCTION",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEFAULTLIKE_DEFAULTCTOR"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEFAULTLIKE_MOVECTOR"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEFAULTLIKE_COPYCTOR"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEFAULTLIKE_DTOR"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEFAULTLIKE_MOVEOTOR"
+       },
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DEFAULTLIKE_COPYOTOR"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_MEMBER_INITIALIZATION",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_MEMBER_INITIALIZATION"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_PASS_BY_REFERENCE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_PASS_BY_REFERENCE"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_UNUSED_OBJECT",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_UNUSED_OBJECT"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_STD_FUNCTION",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_STD_FUNCTION"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_USE_OF_MAP_INSTEAD_OF_SET",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_USE_OF_MAP_INSTEAD_OF_SET"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_COPY_ON_LAST_USE",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_COPY_ON_LAST_USE"
+       }
+      ]
+     },
+     {
+      "id": "EXPENSIVE_COPY_FROM_TYPE_CONVERSION",
+      "impact": "Medium",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_EXPENSIVE_COPY_FROM_TYPE_CONVERSION"
+       }
+      ]
+     },
+     {
+      "id": "ENUM_BASE_TYPE_TOO_LARGE",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_ENUM_BASE_TYPE_TOO_LARGE"
+       }
+      ]
+     },
+     {
+      "id": "DESTRUCTOR_MAY_THROW",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_DESTRUCTOR_MAY_THROW"
+       }
+      ]
+     },
+     {
+      "id": "SWAP_MAY_THROW",
+      "impact": "Low",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_SWAP_DECL_MAY_THROW"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CUSTOM_RULES",
+    "checks": [
+     {
+      "id": "CUSTOM_RULE_01",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_01"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_02",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_02"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_03",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_03"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_04",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_04"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_05",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_05"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_06",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_06"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_07",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_07"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_08",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_08"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_09",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_09"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_10",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_10"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_11",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_11"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_12",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_12"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_13",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_13"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_14",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_14"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_15",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_15"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_16",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_16"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_17",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_17"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_18",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_18"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_19",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_19"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_20",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_20"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_21",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_21"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_22",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_22"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_23",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_23"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_24",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_24"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_25",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_25"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_26",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_26"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_27",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_27"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_28",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_28"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_29",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_29"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_RULE_30",
+      "impact": "Low",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_RULE_30"
+       }
+      ]
+     },
+     {
+      "id": "CUSTOM_LIB",
+      "impact": "High",
+      "language": "C C++",
+      "implemented": "false",
+      "feature_off": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UD_CUSTOM_LIB"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "global_variables_catalog": {
+  "name": "Variable",
+  "type": "Global_Variable",
+  "language": "Ada C C++",
+  "revision": "R2024a",
+  "id": "VARIABLE",
+  "sections": [
+   {
+    "name": "Shared_Global_Variable",
+    "checks": [
+     {
+      "id": "Global_shared_unprotected_variable",
+      "mappings": []
+     },
+     {
+      "id": "Global_shared_protected_variable",
+      "mappings": []
+     }
+    ]
+   },
+   {
+    "name": "Unshared_Global_Variable",
+    "checks": [
+     {
+      "id": "Global_unshared_variable",
+      "mappings": []
+     },
+     {
+      "id": "Global_unused_variable",
+      "mappings": []
+     }
+    ]
+   }
+  ]
+ },
+ "guidelines_catalog": {
+  "name": "Guidelines",
+  "type": "Metrics",
+  "language": "C C++",
+  "revision": "R2023a",
+  "id": "GUIDELINE",
+  "sections": [
+   {
+    "name": "Software Complexity",
+    "checks": [
+     {
+      "id": "SC01",
+      "threshold": "10000",
+      "description": "Number of lines exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_TOTAL_LINES"
+       }
+      ]
+     },
+     {
+      "id": "SC02",
+      "threshold": "20",
+      "category": "his",
+      "description": "Comment density falls below threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_COMF"
+       }
+      ]
+     },
+     {
+      "id": "SC03",
+      "threshold": "20",
+      "description": "Call tree complexity exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_FCO"
+       }
+      ]
+     },
+     {
+      "id": "SC04",
+      "threshold": "5",
+      "category": "his",
+      "description": "Number of calling functions exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_CALLING"
+       }
+      ]
+     },
+     {
+      "id": "SC05",
+      "threshold": "7",
+      "category": "his",
+      "description": "Number of called functions exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_CALLS"
+       }
+      ]
+     },
+     {
+      "id": "SC06",
+      "threshold": "50",
+      "description": "Number of function calls exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_NCALLS"
+       }
+      ]
+     },
+     {
+      "id": "SC07",
+      "threshold": "5",
+      "category": "his",
+      "description": "Number of function parameters exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_PARAM"
+       }
+      ]
+     },
+     {
+      "id": "SC08",
+      "threshold": "20",
+      "description": "Number of local non-static variables exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_LOCAL_VARS"
+       }
+      ]
+     },
+     {
+      "id": "SC09",
+      "threshold": "20",
+      "description": "Number of local static variables exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_LOCAL_STATIC_VARS"
+       }
+      ]
+     },
+     {
+      "id": "SC10",
+      "threshold": "1200",
+      "description": "Number of lines in function body exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_FLIN"
+       }
+      ]
+     },
+     {
+      "id": "SC11",
+      "threshold": "1000",
+      "description": "Number of executable lines in function body exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_FXLN"
+       }
+      ]
+     },
+     {
+      "id": "SC12",
+      "threshold": "50",
+      "category": "his",
+      "description": "Number of statements exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_STMT"
+       }
+      ]
+     },
+     {
+      "id": "SC13",
+      "threshold": "0",
+      "category": "his",
+      "description": "Number of goto statements exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_GOTO"
+       }
+      ]
+     },
+     {
+      "id": "SC14",
+      "threshold": "4",
+      "category": "his",
+      "description": "Depth of call nesting exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_LEVEL"
+       }
+      ]
+     },
+     {
+      "id": "SC15",
+      "threshold": "80",
+      "category": "his",
+      "description": "Number of static paths exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_PATH"
+       }
+      ]
+     },
+     {
+      "id": "SC16",
+      "threshold": "1",
+      "category": "his",
+      "description": "Number of return statements exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_RETURN"
+       }
+      ]
+     },
+     {
+      "id": "SC17",
+      "threshold": "10",
+      "category": "his",
+      "description": "Cyclomatic complexity exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_VG"
+       }
+      ]
+     },
+     {
+      "id": "SC18",
+      "threshold": "400",
+      "category": "his",
+      "description": "Language scope exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_VOCF"
+       }
+      ]
+     },
+     {
+      "id": "SC19",
+      "threshold": "0",
+      "category": "his",
+      "description": "Number of direct recursions exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_AP_CG_DIRECT_CYCLE"
+       }
+      ]
+     },
+     {
+      "id": "SC20",
+      "threshold": "0",
+      "category": "his",
+      "description": "Number of recursions exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_AP_CG_CYCLE"
+       }
+      ]
+     },
+     {
+      "id": "SC21",
+      "threshold": "10000",
+      "description": "Function stress complexity exceeds threshold",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PS_INTERNAL_CM_FSC"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "rte_catalog": {
+  "name": "Run-time Errors",
+  "type": "Run-time Errors",
+  "language": "Ada C C++",
+  "revision": "R2023a",
+  "id": "RTE",
+  "sections": [
+   {
+    "name": "NUMERICAL_CHECKS",
+    "checks": [
+     {
+      "id": "POW",
+      "language": "Ada",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "INT_POW"
+       },
+       {
+        "reference": "internal",
+        "ids": "FLOAT_POW"
+       }
+      ]
+     },
+     {
+      "id": "UOVFL",
+      "language": "Ada C C++",
+      "deprecated": "true",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": ""
+       }
+      ]
+     },
+     {
+      "id": "UNFL",
+      "language": "Ada C C++",
+      "deprecated": "true",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": ""
+       }
+      ]
+     },
+     {
+      "id": "ZDV",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "INT_ZDV"
+       },
+       {
+        "reference": "internal",
+        "ids": "FLOAT_ZDV"
+       }
+      ]
+     },
+     {
+      "id": "OVFL",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "INT_OVFL"
+       },
+       {
+        "reference": "internal",
+        "ids": "FLOAT_OVFL"
+       },
+       {
+        "reference": "internal",
+        "ids": "INT_CONV_OVFL"
+       },
+       {
+        "reference": "internal",
+        "ids": "FLOAT_CONV_OVFL"
+       },
+       {
+        "reference": "internal",
+        "ids": "INT_DIV_OVFL"
+       },
+       {
+        "reference": "internal",
+        "ids": "FLOAT_DIV_OVFL"
+       },
+       {
+        "reference": "internal",
+        "ids": "NON_FINITE_INF"
+       }
+      ]
+     },
+     {
+      "id": "INVALID_FLOAT_OP",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "NON_FINITE_NAN"
+       },
+       {
+        "reference": "internal",
+        "ids": "INVALID_FLOAT_OP"
+       }
+      ]
+     },
+     {
+      "id": "SUBNORMAL",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "SUBNORMAL"
+       }
+      ]
+     },
+     {
+      "id": "SHF",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "SHF"
+       },
+       {
+        "reference": "internal",
+        "ids": "LSHFP"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "STATIC_MEMORY_CHECKS",
+    "checks": [
+     {
+      "id": "OBAI",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "OBAI"
+       }
+      ]
+     },
+     {
+      "id": "IDP",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "IDP"
+       },
+       {
+        "reference": "internal",
+        "ids": "IDR"
+       }
+      ]
+     },
+     {
+      "id": "ABS_ADDR",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "ABS_ADDR"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "DATA_FLOW_CHECKS",
+    "checks": [
+     {
+      "id": "NIV",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "NIV"
+       }
+      ]
+     },
+     {
+      "id": "NIVL",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "NIVL"
+       }
+      ]
+     },
+     {
+      "id": "UNR",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "is_threshold_disabled": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "UNR"
+       }
+      ]
+     },
+     {
+      "id": "FNC",
+      "language": "C C++",
+      "implemented": "true",
+      "is_threshold_disabled": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "FNC"
+       }
+      ]
+     },
+     {
+      "id": "FNR",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "is_threshold_disabled": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "FNR"
+       }
+      ]
+     },
+     {
+      "id": "NIP",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "NIP"
+       }
+      ]
+     },
+     {
+      "id": "IRV",
+      "language": "C",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "IRV"
+       }
+      ]
+     },
+     {
+      "id": "GLOBAL_SET_AT_INITIALIZATION",
+      "language": "C",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "GLOBAL_SET_AT_INITIALIZATION"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "OTHER_CHECKS",
+    "checks": [
+     {
+      "id": "ASRT",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "ASRT"
+       }
+      ]
+     },
+     {
+      "id": "COR",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "ACER"
+       },
+       {
+        "reference": "internal",
+        "ids": "COR"
+       },
+       {
+        "reference": "internal",
+        "ids": "DRS"
+       },
+       {
+        "reference": "internal",
+        "ids": "FPPF"
+       },
+       {
+        "reference": "internal",
+        "ids": "GASSERT"
+       },
+       {
+        "reference": "internal",
+        "ids": "POSITIVE_VLA"
+       },
+       {
+        "reference": "internal",
+        "ids": "VA_ARG"
+       }
+      ]
+     },
+     {
+      "id": "IPT",
+      "language": "C",
+      "deprecated": "true",
+      "implemented": "true",
+      "is_threshold_disabled": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": ""
+       }
+      ]
+     },
+     {
+      "id": "STD_LIB",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "STD_LIB"
+       }
+      ]
+     },
+     {
+      "id": "STUB_PRECONDITION",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "STUB_PRECONDITION"
+       }
+      ]
+     },
+     {
+      "id": "AUTOSAR_USE",
+      "language": "C",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "AUTOSAR_USE"
+       }
+      ]
+     },
+     {
+      "id": "AUTOSAR_IMPL",
+      "language": "C",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "AUTOSAR_IMPL"
+       }
+      ]
+     },
+     {
+      "id": "AUTOSAR_NOIMPL",
+      "language": "C",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "AUTOSAR_NOIMPL"
+       }
+      ]
+     },
+     {
+      "id": "AUTOSAR_COMPLIANCE",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "AUTOSAR_COMPLIANCE"
+       }
+      ]
+     },
+     {
+      "id": "SIMULINK_DESIGN_MINMAX",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "SIMULINK_DESIGN_MINMAX"
+       }
+      ]
+     },
+     {
+      "id": "I2C_SMBUS_COMPLIANCE",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "I2C_SMBUS_COMPLIANCE"
+       }
+      ]
+     },
+     {
+      "id": "CODE_BEHAVIOR_SPEC_COMPLIANCE",
+      "language": "C C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "CODE_BEHAVIOR_SPEC_COMPLIANCE"
+       }
+      ]
+     },
+     {
+      "id": "EXCP",
+      "language": "Ada",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "EXCP"
+       }
+      ]
+     },
+     {
+      "id": "PRECONDITION",
+      "language": "C C++",
+      "implemented": "true",
+      "is_threshold_disabled": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PRECONDITION"
+       }
+      ]
+     },
+     {
+      "id": "POSTCONDITION",
+      "language": "C C++",
+      "implemented": "true",
+      "is_threshold_disabled": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "POSTCONDITION"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CONTROL_FLOW_CHECKS",
+    "checks": [
+     {
+      "id": "NTC",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "is_threshold_disabled": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "NTC"
+       },
+       {
+        "reference": "internal",
+        "ids": "NTC_FP"
+       },
+       {
+        "reference": "internal",
+        "ids": "NTC_VC"
+       },
+       {
+        "reference": "internal",
+        "ids": "NTC_PMF"
+       },
+       {
+        "reference": "internal",
+        "ids": "NTC_ACCEPT"
+       },
+       {
+        "reference": "internal",
+        "ids": "NTC_NO_RETURN"
+       }
+      ]
+     },
+     {
+      "id": "NTL",
+      "language": "Ada C C++",
+      "implemented": "true",
+      "is_threshold_disabled": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "NTL"
+       }
+      ]
+     },
+     {
+      "id": "K_NTC",
+      "language": "Ada C C++",
+      "deprecated": "true",
+      "implemented": "true",
+      "is_threshold_disabled": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "K_NTC"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CPP_CHECKS",
+    "checks": [
+     {
+      "id": "OOP",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "CTR"
+       },
+       {
+        "reference": "internal",
+        "ids": "PVC"
+       },
+       {
+        "reference": "internal",
+        "ids": "PMF"
+       }
+      ]
+     },
+     {
+      "id": "CPP",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "DCTp"
+       },
+       {
+        "reference": "internal",
+        "ids": "DCTr"
+       },
+       {
+        "reference": "internal",
+        "ids": "INIT_EXCEED_ALLOC"
+       },
+       {
+        "reference": "internal",
+        "ids": "PAS"
+       },
+       {
+        "reference": "internal",
+        "ids": "PLACEMENT_NEW"
+       },
+       {
+        "reference": "internal",
+        "ids": "TID"
+       }
+      ]
+     },
+     {
+      "id": "NNT",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "NNR"
+       }
+      ]
+     },
+     {
+      "id": "FRV",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "FRV"
+       }
+      ]
+     },
+     {
+      "id": "EXC",
+      "language": "C++",
+      "implemented": "true",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "PCF"
+       },
+       {
+        "reference": "internal",
+        "ids": "NTA"
+       },
+       {
+        "reference": "internal",
+        "ids": "THD"
+       },
+       {
+        "reference": "internal",
+        "ids": "THR"
+       },
+       {
+        "reference": "internal",
+        "ids": "EEXU"
+       },
+       {
+        "reference": "internal",
+        "ids": "EXD"
+       },
+       {
+        "reference": "internal",
+        "ids": "SEH"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "specification_catalog": {
+  "name": "Specification",
+  "type": "Specification",
+  "language": "C C++",
+  "revision": "R2023b",
+  "id": "SPECIFICATION",
+  "sections": [
+   {
+    "name": "IMPACT_SPECIFICATIONS",
+    "checks": [
+     {
+      "id": "EXPECTED_IMPACT",
+      "language": "C C++",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "EXPECTED_IMPACT"
+       }
+      ]
+     },
+     {
+      "id": "EXPECTED_NO_IMPACT",
+      "language": "C C++",
+      "mappings": [
+       {
+        "reference": "internal",
+        "ids": "EXPECTED_NO_IMPACT"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

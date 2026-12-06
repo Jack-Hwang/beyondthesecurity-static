@@ -1,0 +1,50 @@
+{
+  "schema": "prover-cfg-v1",
+  "name": "zdv_green",
+  "description": "ZDV golden: q = 100 / d where the path condition assume(d >= 1) narrows the divisor interval to [1,+inf), provably excluding 0 (expected green).",
+  "functions": {
+    "zdv_green": {
+      "params": ["d"],
+      "locals": ["q"],
+      "entry": "B0",
+      "blocks": {
+        "B0": {
+          "ops": [],
+          "succs": ["B1", "B2"]
+        },
+        "B1": {
+          "ops": [
+            {"op": "assume",
+             "cond": {"expr": "cmp", "opr": ">=",
+                      "left": {"expr": "var", "name": "d"},
+                      "right": {"expr": "const", "value": 1}},
+             "branch": "true"}
+          ],
+          "succs": ["B3"]
+        },
+        "B2": {
+          "ops": [
+            {"op": "assume",
+             "cond": {"expr": "cmp", "opr": ">=",
+                      "left": {"expr": "var", "name": "d"},
+                      "right": {"expr": "const", "value": 1}},
+             "branch": "false"}
+          ],
+          "succs": []
+        },
+        "B3": {
+          "ops": [
+            {"op": "check", "id": "zdv_1", "kind": "zdv",
+             "dividend": {"expr": "const", "value": 100},
+             "divisor": {"expr": "var", "name": "d"}},
+            {"op": "assign", "target": "q",
+             "value": {"expr": "binop", "opr": "/",
+                       "left": {"expr": "const", "value": 100},
+                       "right": {"expr": "var", "name": "d"}}}
+          ],
+          "succs": []
+        }
+      }
+    }
+  }
+}
