@@ -3,8 +3,10 @@
 Ties every detection layer into ONE scan call over a C source file:
   1. prover_guard RTE abstract interpreter (42/42 checks, 4-color verdicts)
   2. prover_guard cpp_checks (5 C++-front lightweight scanners)
-  3. scan_core pattern engine (14 syntactic patterns, catalog attribution)
-  4. dast_guard.active ActiveScanner (78 checkers, insertion-point driven)
+  3. verifier.rules pattern engine (syntactic patterns, catalog attribution)
+  4. bugfinder_guard domain scanners (5 domains: crypto / cpp / control /
+     resource / concurrency-quality -- the Bug Finder-style check families)
+  5. dast_guard.active ActiveScanner (78 checkers, insertion-point driven)
 
 Honesty contract:
   - every finding carries its originating engine name;
@@ -19,7 +21,8 @@ from __future__ import annotations
 import os
 from typing import Any, Dict, List, Optional
 
-ENGINES = ("prover_rte", "cpp_checks", "pattern_checks", "active_scanner")
+ENGINES = ("prover_rte", "cpp_checks", "pattern_checks",
+           "bugfinder_domains", "active_scanner")
 
 
 def bugfinder_scan(source: str, filename: str = "test.c",
@@ -94,7 +97,17 @@ def bugfinder_scan(source: str, filename: str = "test.c",
     except Exception as exc:
         engine_notes.append(f"pattern_checks failed: {exc}")
 
-    # -- layer 4: active scanner (78 checkers, insertion-point driven) ------
+    # -- layer 4: bugfinder_guard domain scanners (5 domains) ---------------
+    try:
+        from bugfinder_guard.scan import scan_source
+        bf = scan_source(source, file=filename)
+        for f in bf.get("findings", []):
+            findings.append({"engine": "bugfinder_domains", **f})
+        engine_count += 1
+    except Exception as exc:
+        engine_notes.append(f"bugfinder_domains failed: {exc}")
+
+    # -- layer 5: active scanner (78 checkers, insertion-point driven) ------
     if include_active_scanner and target is not None:
         try:
             from dast_guard.active import ActiveScanner

@@ -3,6 +3,10 @@
 Purpose: analyze real C sources (the Polyspace Code_Prover_Example golden) with
 the STEP A/B engine.  Supported subset (honest scope, recorded per function):
   * int / float / void functions, params, locals (const/volatile qualifiers),
+  * simple value typedefs (``typedef unsigned char u8;``) collected into a
+    typedef table and recognized as int/float kinds -- pointer, struct/enum/
+    union, array and function-pointer typedefs are NOT collected (functions
+    using them stay unsupported and honest-skip),
   * declarations with/without initializers, int arrays with fixed size,
   * assignments, if/else, while, for, break, continue, return,
   * arithmetic (+ - * / %), unary (- !), comparisons, && || !,
@@ -34,6 +38,47 @@ _KW = {"int", "float", "double", "void", "char", "static", "extern", "const",
 # unknown externs default to int/TOP)
 _EXTERN_FLOAT = {"random_float", "cos", "sqrt", "get_oil_pressure_float"}
 _FLOAT_FUNCS = {"random_float", "cos", "sqrt"}
+
+# base tokens a simple value typedef's spec may consist of (no "*" / "[" /
+# "struct" / "enum" / "union" / "(" -- those are NOT collected, honesty
+# contract: unsupported shapes stay unsupported)
+_TYPEDEF_BASE = {"int", "float", "double", "char", "unsigned", "signed",
+                 "long", "short", "const", "volatile"}
+
+
+def _collect_typedefs(toks: List[Tuple[str, str]]) -> Dict[str, str]:
+    """Collect simple value typedefs (``typedef unsigned char u8;``) into an
+    alias -> "int"|"float" table so the parser recognizes typedef'd types.
+
+    Scans the token stream only -- no semantics, no side effects.  A typedef
+    whose spec carries anything beyond plain base-type tokens (pointer star,
+    brackets, struct/enum/union, parens) is skipped: the functions that use
+    such an alias stay outside the supported subset and honest-skip.
+    """
+    kinds: Dict[str, str] = {}
+    i = 0
+    n = len(toks)
+    while i < n:
+        if toks[i][1] != "typedef":
+            i += 1
+            continue
+        j = i + 1
+        spec: List[str] = []
+        while j < n and toks[j][1] != ";":
+            spec.append(toks[j][1])
+            j += 1
+        if j >= n or not spec:
+            break
+        alias = spec[-1]
+        base = spec[:-1]
+        if (re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", alias)
+                and alias not in _TYPEDEF_BASE
+                and base
+                and all(b in _TYPEDEF_BASE for b in base)):
+            is_float = any(b in ("float", "double") for b in base)
+            kinds.setdefault(alias, "float" if is_float else "int")
+        i = j + 1
+    return kinds
 
 
 # --------------------------------------------------------------------------
@@ -122,6 +167,9 @@ class CSubParser:
         self.uninit_candidates: set = set()
         self.pointer_reason: Optional[str] = None
         self.tmp_counter = 0
+        # typedef alias -> "int" | "float" (simple value typedefs only;
+        # filled by parse_c_source via _collect_typedefs before parsing)
+        self.typedef_kinds: Dict[str, str] = {}
 
     # -- helpers ------------------------------------------------------------
     def is_float_expr(self, e) -> bool:
@@ -269,9 +317,10 @@ class CSubParser:
     def parse_statement(self, out: List[dict], func: str,
                         break_stack: List[str], cont_stack: List[str]):
         kind, val = self.p.peek()
-        if kind == "id" and val in ("int", "float", "double", "char", "unsigned",
-                                    "signed", "long", "short", "static", "const",
-                                    "volatile", "extern"):
+        if kind == "id" and (val in ("int", "float", "double", "char", "unsigned",
+                                     "signed", "long", "short", "static", "const",
+                                     "volatile", "extern")
+                             or val in self.typedef_kinds):
             self.parse_declaration(out, func)
             return
         if val == "if":
@@ -301,6 +350,10 @@ class CSubParser:
             if self.p.peek()[1] != ";":
                 e = self.parse_assign_expr()
             self.p.expect(";")
+            if e is not None:
+                # a returned expression reads locals: NIV-check the
+                # uninitialized candidates before the value escapes
+                self.niv_guard(e, out, func, [0])
             out.append({"__return__": e})
             return
         if val == "{":
@@ -542,7 +595,8 @@ class CSubParser:
             if q == "volatile":
                 is_volatile = True
         t = self.p.next()
-        if t[1] in ("float", "double"):
+        if (t[1] in ("float", "double")
+                or self.typedef_kinds.get(t[1]) == "float"):
             is_float = True
         while True:
             name = self.p.next()[1]
@@ -675,7 +729,8 @@ class CSubParser:
         while self.p.peek()[1] in ("static", "extern", "const", "volatile"):
             self.p.next()
         t = self.p.next()
-        if t[1] not in ("int", "float", "void", "double", "char"):
+        if (t[1] not in ("int", "float", "void", "double", "char")
+                and t[1] not in self.typedef_kinds):
             self.p.i = save
             return None
         name_tok = self.p.peek()
@@ -698,7 +753,8 @@ class CSubParser:
                 if pt[1] == "void" and self.p.peek()[1] == ")":
                     self.p.expect(")")
                     break
-                is_f = pt[1] in ("float", "double")
+                is_f = (pt[1] in ("float", "double")
+                        or self.typedef_kinds.get(pt[1]) == "float")
                 if self.p.accept("*"):
                     pointer_params = True
                     pname = self.p.next()[1]
@@ -907,6 +963,7 @@ def parse_c_source(text: str, name: str = "program") -> Dict[str, Any]:
     and excluded from the CFG program."""
     toks = tokenize(text)
     parser = CSubParser(toks)
+    parser.typedef_kinds = _collect_typedefs(toks)
     functions: Dict[str, Any] = {}
     skip_records: Dict[str, str] = {}
     guard = 0

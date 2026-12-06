@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "beyondthesecurity-static"
-version = "0.1.0"
+version = "0.1.1"
 description = "Static analyzer for embedded systems: MISRA/AUTOSAR/CERT coding-standards guard, abstract-interpretation RTE prover, Bug Finder-style defect scanners"
 readme = "README.md"
 requires-python = ">=3.10"
