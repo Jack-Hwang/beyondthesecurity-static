@@ -7,3 +7,4 @@ build/
 .bts/
 data-local/
 evidence/
+data/*.db
